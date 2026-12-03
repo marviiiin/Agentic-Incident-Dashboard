@@ -1,0 +1,237 @@
+{
+  "video": "C:\\Users\\okmar\\Desktop\\fall26\\AI in Mobility\\project\\titan\\data\\master\\videos\\darts_35\\incident\\8_24_22_I_75_incidentDownstream1.MP4",
+  "meta": {
+    "fps": 25.0,
+    "m_per_px": 0.06768308182751297,
+    "scale_source": "median car = 66 px taken as 4.5 m",
+    "axis_deg": 1.8941511799115323,
+    "n_frames": 670,
+    "duration_s": 26.8,
+    "n_tracks": 54,
+    "n_segments": 58,
+    "camera_fit_ok_frac": 1.0,
+    "warnings": []
+  },
+  "directions": [
+    {
+      "direction": "+",
+      "vehicles": 42,
+      "road_seen_m": 150.0,
+      "median_speed_kmh": 2.8048043973762193,
+      "p85_speed_kmh": 14.458317934716176,
+      "min_space_mean_speed_kmh": 4.25358473612246,
+      "max_density_veh_km": 422.2925898300168,
+      "max_flow_veh_h": 2179.667911923774,
+      "observed_cells": 20,
+      "congested_cells": 20,
+      "first_congested_cell": {
+        "t_s": 0.0,
+        "x_m": 90.0
+      },
+      "stopped_vehicles": [
+        {
+          "id": 6,
+          "from_s": 0.0,
+          "to_s": 6.8,
+          "x_m": 112.0,
+          "lateral_m": 18.5
+        },
+        {
+          "id": 8,
+          "from_s": 0.0,
+          "to_s": 5.4,
+          "x_m": 115.1,
+          "lateral_m": 14.7
+        },
+        {
+          "id": 11,
+          "from_s": 0.0,
+          "to_s": 7.3,
+          "x_m": 107.7,
+          "lateral_m": 14.2
+        },
+        {
+          "id": 13,
+          "from_s": 0.0,
+          "to_s": 8.0,
+          "x_m": 106.5,
+          "lateral_m": 20.3
+        },
+        {
+          "id": 15,
+          "from_s": 0.9,
+          "to_s": 9.5,
+          "x_m": 100.3,
+          "lateral_m": 20.5
+        },
+        {
+          "id": 17,
+          "from_s": 1.0,
+          "to_s": 9.2,
+          "x_m": 99.6,
+          "lateral_m": 14.1
+        },
+        {
+          "id": 26,
+          "from_s": 2.7,
+          "to_s": 11.4,
+          "x_m": 91.9,
+          "lateral_m": 14.4
+        },
+        {
+          "id": 43,
+          "from_s": 5.3,
+          "to_s": 14.0,
+          "x_m": 82.1,
+          "lateral_m": 20.8
+        },
+        {
+          "id": 44,
+          "from_s": 5.4,
+          "to_s": 13.9,
+          "x_m": 83.3,
+          "lateral_m": 14.8
+        },
+        {
+          "id": 50,
+          "from_s": 6.7,
+          "to_s": 15.3,
+          "x_m": 76.6,
+          "lateral_m": 20.6
+        },
+        {
+          "id": 69,
+          "from_s": 12.3,
+          "to_s": 20.9,
+          "x_m": 57.6,
+          "lateral_m": 21.2
+        },
+        {
+          "id": 72,
+          "from_s": 13.8,
+          "to_s": 22.3,
+          "x_m": 51.8,
+          "lateral_m": 21.7
+        },
+        {
+          "id": 78,
+          "from_s": 15.6,
+          "to_s": 24.6,
+          "x_m": 45.5,
+          "lateral_m": 21.9
+        },
+        {
+          "id": 86,
+          "from_s": 16.6,
+          "to_s": 25.4,
+          "x_m": 42.7,
+          "lateral_m": 16.5
+        },
+        {
+          "id": 91,
+          "from_s": 17.2,
+          "to_s": 24.9,
+          "x_m": 36.9,
+          "lateral_m": 22.0
+        },
+        {
+          "id": 99,
+          "from_s": 17.9,
+          "to_s": 26.8,
+          "x_m": 37.3,
+          "lateral_m": 16.1
+        },
+        {
+          "id": 120,
+          "from_s": 19.9,
+          "to_s": 26.8,
+          "x_m": 29.3,
+          "lateral_m": 16.3
+        },
+        {
+          "id": 128,
+          "from_s": 21.3,
+          "to_s": 26.8,
+          "x_m": 22.8,
+          "lateral_m": 15.6
+        },
+        {
+          "id": 140,
+          "from_s": 21.2,
+          "to_s": 26.8,
+          "x_m": 21.8,
+          "lateral_m": 22.3
+        }
+      ],
+      "figure": "C:\\Users\\okmar\\Desktop\\fall26\\AI in Mobility\\project\\titan\\results\\traffic_state\\8_24_22_I_75_incidentDownstream1\\traffic_state_pos.png"
+    },
+    {
+      "direction": "-",
+      "vehicles": 12,
+      "road_seen_m": 150.0,
+      "median_speed_kmh": 0.0,
+      "p85_speed_kmh": 6.374904796345799,
+      "min_space_mean_speed_kmh": 0.1517907410941023,
+      "max_density_veh_km": 195.1999999999998,
+      "max_flow_veh_h": 704.1972893519242,
+      "observed_cells": 15,
+      "congested_cells": 15,
+      "first_congested_cell": {
+        "t_s": 0.0,
+        "x_m": 10.0
+      },
+      "stopped_vehicles": [
+        {
+          "id": 1,
+          "from_s": 0.0,
+          "to_s": 5.6,
+          "x_m": 23.6,
+          "lateral_m": -17.3
+        },
+        {
+          "id": 5,
+          "from_s": 0.2,
+          "to_s": 11.8,
+          "x_m": 43.2,
+          "lateral_m": -17.2
+        },
+        {
+          "id": 19,
+          "from_s": 0.2,
+          "to_s": 6.2,
+          "x_m": 23.1,
+          "lateral_m": -8.2
+        },
+        {
+          "id": 53,
+          "from_s": 8.0,
+          "to_s": 19.0,
+          "x_m": 72.1,
+          "lateral_m": -18.9
+        },
+        {
+          "id": 71,
+          "from_s": 16.7,
+          "to_s": 24.6,
+          "x_m": 92.8,
+          "lateral_m": -19.2
+        },
+        {
+          "id": 89,
+          "from_s": 19.0,
+          "to_s": 26.8,
+          "x_m": 104.0,
+          "lateral_m": -19.5
+        },
+        {
+          "id": 111,
+          "from_s": 19.0,
+          "to_s": 26.8,
+          "x_m": 110.8,
+          "lateral_m": -19.4
+        }
+      ],
+      "figure": "C:\\Users\\okmar\\Desktop\\fall26\\AI in Mobility\\project\\titan\\results\\traffic_state\\8_24_22_I_75_incidentDownstream1\\traffic_state_neg.png"
+    }
+  ]
+}

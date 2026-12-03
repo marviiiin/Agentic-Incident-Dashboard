@@ -1,0 +1,162 @@
+{
+  "video": "C:\\Users\\okmar\\Desktop\\fall26\\AI in Mobility\\project\\titan\\data\\master\\videos\\darts_35\\incident\\10_27_22-right-200ft_South_IRX(2).MP4",
+  "meta": {
+    "fps": 25.0,
+    "m_per_px": 0.04873782917684379,
+    "scale_source": "median car = 92 px taken as 4.5 m",
+    "axis_deg": 0.4789822407450207,
+    "n_frames": 3954,
+    "duration_s": 158.16,
+    "n_tracks": 118,
+    "n_segments": 127,
+    "camera_fit_ok_frac": 0.9724329792615073,
+    "warnings": []
+  },
+  "directions": [
+    {
+      "direction": "-",
+      "vehicles": 118,
+      "road_seen_m": 100.0,
+      "median_speed_kmh": 7.717146075642642,
+      "p85_speed_kmh": 11.42758175936561,
+      "min_space_mean_speed_kmh": 0.0,
+      "max_density_veh_km": 585.1105551010456,
+      "max_flow_veh_h": 5002.345793830612,
+      "observed_cells": 84,
+      "congested_cells": 84,
+      "first_congested_cell": {
+        "t_s": 0.0,
+        "x_m": 60.0
+      },
+      "stopped_vehicles": [
+        {
+          "id": 3,
+          "from_s": 0.0,
+          "to_s": 31.1,
+          "x_m": 78.2,
+          "lateral_m": -16.6
+        },
+        {
+          "id": 11,
+          "from_s": 4.7,
+          "to_s": 23.8,
+          "x_m": 77.5,
+          "lateral_m": -20.0
+        },
+        {
+          "id": 62,
+          "from_s": 58.3,
+          "to_s": 64.7,
+          "x_m": 80.2,
+          "lateral_m": -13.5
+        },
+        {
+          "id": 67,
+          "from_s": 52.8,
+          "to_s": 58.3,
+          "x_m": 59.5,
+          "lateral_m": -11.9
+        },
+        {
+          "id": 86,
+          "from_s": 60.6,
+          "to_s": 75.0,
+          "x_m": 66.7,
+          "lateral_m": -20.2
+        },
+        {
+          "id": 132,
+          "from_s": 72.2,
+          "to_s": 80.8,
+          "x_m": 59.6,
+          "lateral_m": -20.8
+        },
+        {
+          "id": 183,
+          "from_s": 89.4,
+          "to_s": 108.0,
+          "x_m": 45.3,
+          "lateral_m": -10.6
+        },
+        {
+          "id": 188,
+          "from_s": 92.0,
+          "to_s": 104.3,
+          "x_m": 38.9,
+          "lateral_m": -13.5
+        },
+        {
+          "id": 191,
+          "from_s": 92.8,
+          "to_s": 106.3,
+          "x_m": 41.6,
+          "lateral_m": -16.6
+        },
+        {
+          "id": 198,
+          "from_s": 97.9,
+          "to_s": 113.1,
+          "x_m": 41.7,
+          "lateral_m": -19.7
+        },
+        {
+          "id": 214,
+          "from_s": 108.4,
+          "to_s": 124.1,
+          "x_m": 41.3,
+          "lateral_m": -13.5
+        },
+        {
+          "id": 215,
+          "from_s": 111.3,
+          "to_s": 126.9,
+          "x_m": 35.3,
+          "lateral_m": -11.0
+        },
+        {
+          "id": 217,
+          "from_s": 111.9,
+          "to_s": 129.3,
+          "x_m": 33.6,
+          "lateral_m": -16.5
+        },
+        {
+          "id": 228,
+          "from_s": 120.2,
+          "to_s": 134.8,
+          "x_m": 32.5,
+          "lateral_m": -11.9
+        },
+        {
+          "id": 243,
+          "from_s": 132.4,
+          "to_s": 155.3,
+          "x_m": 30.7,
+          "lateral_m": -20.1
+        },
+        {
+          "id": 244,
+          "from_s": 133.7,
+          "to_s": 148.4,
+          "x_m": 30.3,
+          "lateral_m": -16.3
+        },
+        {
+          "id": 253,
+          "from_s": 139.9,
+          "to_s": 158.1,
+          "x_m": 26.8,
+          "lateral_m": -13.9
+        },
+        {
+          "id": 258,
+          "from_s": 146.8,
+          "to_s": 158.1,
+          "x_m": 17.6,
+          "lateral_m": -20.7
+        }
+      ],
+      "figure": "C:\\Users\\okmar\\Desktop\\fall26\\AI in Mobility\\project\\titan\\results\\traffic_state\\10_27_22-right-200ft_South_IRX(2)\\traffic_state_neg.png"
+    }
+  ]
+}

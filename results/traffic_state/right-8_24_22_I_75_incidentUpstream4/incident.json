@@ -1,0 +1,275 @@
+{
+  "decision": {
+    "label": "incident",
+    "confidence": 0.93,
+    "incident_start_s": 80.7,
+    "incident_location": [
+      "+",
+      60.9
+    ],
+    "reasons": [
+      "dir +: vehicle 428 stopped 12.6 s at x=60.9 m while 5 vehicles passed it (obstruction)"
+    ]
+  },
+  "evidence": [
+    {
+      "direction": "+",
+      "vehicles": 191,
+      "usable": true,
+      "v_free_kmh": 100.0,
+      "v_free_source": "default 100 km/h",
+      "obstructions": [
+        {
+          "id": 153,
+          "t_start_s": 36.9,
+          "t_end_s": 46.4,
+          "visible_s": 9.5,
+          "x_m": 245.9,
+          "lateral_m": 42.2,
+          "vehicles_passing": 2,
+          "closest_passing_lateral_gap_m": 16.7
+        },
+        {
+          "id": 155,
+          "t_start_s": 38.1,
+          "t_end_s": 47.2,
+          "visible_s": 9.1,
+          "x_m": 240.5,
+          "lateral_m": 38.7,
+          "vehicles_passing": 2,
+          "closest_passing_lateral_gap_m": 13.2
+        },
+        {
+          "id": 158,
+          "t_start_s": 38.3,
+          "t_end_s": 47.8,
+          "visible_s": 9.5,
+          "x_m": 240.1,
+          "lateral_m": 42.1,
+          "vehicles_passing": 2,
+          "closest_passing_lateral_gap_m": 16.6
+        },
+        {
+          "id": 168,
+          "t_start_s": 39.7,
+          "t_end_s": 48.6,
+          "visible_s": 8.9,
+          "x_m": 234.0,
+          "lateral_m": 39.2,
+          "vehicles_passing": 3,
+          "closest_passing_lateral_gap_m": 13.1
+        },
+        {
+          "id": 170,
+          "t_start_s": 39.6,
+          "t_end_s": 49.2,
+          "visible_s": 9.6,
+          "x_m": 234.3,
+          "lateral_m": 42.3,
+          "vehicles_passing": 3,
+          "closest_passing_lateral_gap_m": 16.2
+        },
+        {
+          "id": 194,
+          "t_start_s": 43.0,
+          "t_end_s": 52.8,
+          "visible_s": 9.8,
+          "x_m": 218.7,
+          "lateral_m": 39.5,
+          "vehicles_passing": 3,
+          "closest_passing_lateral_gap_m": 12.9
+        },
+        {
+          "id": 217,
+          "t_start_s": 47.5,
+          "t_end_s": 56.7,
+          "visible_s": 9.2,
+          "x_m": 203.0,
+          "lateral_m": 39.9,
+          "vehicles_passing": 2,
+          "closest_passing_lateral_gap_m": 13.4
+        },
+        {
+          "id": 382,
+          "t_start_s": 74.8,
+          "t_end_s": 84.9,
+          "visible_s": 10.1,
+          "x_m": 88.4,
+          "lateral_m": 41.0,
+          "vehicles_passing": 2,
+          "closest_passing_lateral_gap_m": 17.8
+        },
+        {
+          "id": 386,
+          "t_start_s": 75.6,
+          "t_end_s": 85.6,
+          "visible_s": 10.0,
+          "x_m": 85.8,
+          "lateral_m": 44.3,
+          "vehicles_passing": 2,
+          "closest_passing_lateral_gap_m": 21.0
+        },
+        {
+          "id": 401,
+          "t_start_s": 77.4,
+          "t_end_s": 87.4,
+          "visible_s": 10.0,
+          "x_m": 79.1,
+          "lateral_m": 45.1,
+          "vehicles_passing": 3,
+          "closest_passing_lateral_gap_m": 15.4
+        },
+        {
+          "id": 412,
+          "t_start_s": 78.8,
+          "t_end_s": 88.8,
+          "visible_s": 10.0,
+          "x_m": 73.4,
+          "lateral_m": 44.7,
+          "vehicles_passing": 3,
+          "closest_passing_lateral_gap_m": 15.0
+        },
+        {
+          "id": 413,
+          "t_start_s": 78.5,
+          "t_end_s": 88.4,
+          "visible_s": 9.9,
+          "x_m": 75.2,
+          "lateral_m": 26.1,
+          "vehicles_passing": 3,
+          "closest_passing_lateral_gap_m": 2.2
+        },
+        {
+          "id": 414,
+          "t_start_s": 78.8,
+          "t_end_s": 88.9,
+          "visible_s": 10.1,
+          "x_m": 72.8,
+          "lateral_m": 41.4,
+          "vehicles_passing": 3,
+          "closest_passing_lateral_gap_m": 11.7
+        },
+        {
+          "id": 424,
+          "t_start_s": 80.1,
+          "t_end_s": 90.1,
+          "visible_s": 10.0,
+          "x_m": 68.5,
+          "lateral_m": 45.1,
+          "vehicles_passing": 3,
+          "closest_passing_lateral_gap_m": 15.4
+        },
+        {
+          "id": 428,
+          "t_start_s": 80.7,
+          "t_end_s": 93.3,
+          "visible_s": 12.6,
+          "x_m": 60.9,
+          "lateral_m": 41.7,
+          "vehicles_passing": 5,
+          "closest_passing_lateral_gap_m": 12.0
+        },
+        {
+          "id": 434,
+          "t_start_s": 82.4,
+          "t_end_s": 93.7,
+          "visible_s": 11.4,
+          "x_m": 56.5,
+          "lateral_m": 26.6,
+          "vehicles_passing": 4,
+          "closest_passing_lateral_gap_m": 2.8
+        },
+        {
+          "id": 448,
+          "t_start_s": 85.4,
+          "t_end_s": 95.6,
+          "visible_s": 10.2,
+          "x_m": 47.3,
+          "lateral_m": 41.7,
+          "vehicles_passing": 2,
+          "closest_passing_lateral_gap_m": 17.9
+        },
+        {
+          "id": 486,
+          "t_start_s": 93.0,
+          "t_end_s": 100.0,
+          "visible_s": 7.0,
+          "x_m": 17.5,
+          "lateral_m": 41.0,
+          "vehicles_passing": 2,
+          "closest_passing_lateral_gap_m": 10.9
+        }
+      ],
+      "seen_time_bins": 50,
+      "slow_fraction": 1.0,
+      "active_bottleneck": null,
+      "impact": {
+        "total_time_veh_s": 1232.6,
+        "total_distance_veh_km": 1.642,
+        "space_mean_speed_kmh": 4.8,
+        "total_delay_veh_s": 1173.5,
+        "delay_per_vehicle_s": 6.1,
+        "extra_travel_time_s_per_km": 714.5
+      },
+      "speed_by_time_kmh": [
+        0.3,
+        1.5,
+        1.7,
+        1.3,
+        2.0,
+        1.4,
+        0.8,
+        1.0,
+        0.8,
+        1.3,
+        3.2,
+        3.7,
+        3.0,
+        4.6,
+        5.3,
+        10.2,
+        8.0,
+        6.2,
+        1.4,
+        1.2,
+        1.5,
+        1.6,
+        2.1,
+        1.3,
+        3.7,
+        3.5,
+        1.4,
+        1.1,
+        0.8,
+        0.8,
+        0.9,
+        1.7,
+        3.2,
+        1.3,
+        1.5,
+        1.7,
+        2.0,
+        1.6,
+        1.9,
+        1.3,
+        1.4,
+        0.8,
+        0.9,
+        1.4,
+        1.6,
+        1.3,
+        1.6,
+        2.6,
+        2.7,
+        0.2,
+        null
+      ]
+    },
+    {
+      "direction": "-",
+      "vehicles": 0,
+      "usable": false
+    }
+  ],
+  "meta_warnings": []
+}

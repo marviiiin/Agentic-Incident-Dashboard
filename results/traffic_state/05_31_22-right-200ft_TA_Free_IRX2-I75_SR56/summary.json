@@ -1,0 +1,31 @@
+{
+  "video": "data\\master\\videos\\darts_35\\normal\\05_31_22-right-200ft_TA_Free_IRX2-I75_SR56.MP4",
+  "meta": {
+    "fps": 25.0,
+    "m_per_px": 0.04767813687954134,
+    "scale_source": "median car = 94 px taken as 4.5 m",
+    "axis_deg": -0.15179696741619766,
+    "n_frames": 851,
+    "duration_s": 34.04,
+    "n_tracks": 40,
+    "n_segments": 39,
+    "camera_fit_ok_frac": 0.9941245593419507,
+    "warnings": []
+  },
+  "directions": [
+    {
+      "direction": "+",
+      "vehicles": 39,
+      "road_seen_m": 170.0,
+      "median_speed_kmh": 71.04211150470395,
+      "p85_speed_kmh": 89.47023438675812,
+      "min_space_mean_speed_kmh": 58.58542015829145,
+      "max_density_veh_km": 100.8898608376746,
+      "max_flow_veh_h": 7736.746398597238,
+      "observed_cells": 17,
+      "congested_cells": 0,
+      "stopped_vehicles": [],
+      "figure": "C:\\Users\\okmar\\Desktop\\fall26\\AI in Mobility\\project\\titan\\results\\traffic_state\\05_31_22-right-200ft_TA_Free_IRX2-I75_SR56\\traffic_state_pos.png"
+    }
+  ]
+}

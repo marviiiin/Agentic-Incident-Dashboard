@@ -1,0 +1,90 @@
+{
+  "decision": {
+    "label": "congestion",
+    "confidence": 0.9,
+    "incident_start_s": null,
+    "incident_location": null,
+    "reasons": [
+      "slow (<40 km/h) during 100% of observed time, with no obstruction or fixed bottleneck"
+    ]
+  },
+  "evidence": [
+    {
+      "direction": "+",
+      "vehicles": 32,
+      "usable": true,
+      "v_free_kmh": 100.0,
+      "v_free_source": "default 100 km/h",
+      "obstructions": [],
+      "seen_time_bins": 17,
+      "slow_fraction": 1.0,
+      "active_bottleneck": null,
+      "impact": {
+        "total_time_veh_s": 334.4,
+        "total_distance_veh_km": 1.476,
+        "space_mean_speed_kmh": 15.9,
+        "total_delay_veh_s": 281.3,
+        "delay_per_vehicle_s": 8.8,
+        "extra_travel_time_s_per_km": 190.6
+      },
+      "speed_by_time_kmh": [
+        13.1,
+        13.2,
+        19.0,
+        19.5,
+        18.3,
+        15.4,
+        12.9,
+        12.5,
+        14.2,
+        15.2,
+        12.3,
+        6.6,
+        5.6,
+        5.1,
+        8.5,
+        15.2,
+        14.4
+      ]
+    },
+    {
+      "direction": "-",
+      "vehicles": 4,
+      "usable": true,
+      "v_free_kmh": 100.0,
+      "v_free_source": "default 100 km/h",
+      "obstructions": [],
+      "seen_time_bins": 1,
+      "slow_fraction": 0.0,
+      "active_bottleneck": null,
+      "impact": {
+        "total_time_veh_s": 5.6,
+        "total_distance_veh_km": 0.129,
+        "space_mean_speed_kmh": 83.4,
+        "total_delay_veh_s": 0.9,
+        "delay_per_vehicle_s": 0.2,
+        "extra_travel_time_s_per_km": 7.2
+      },
+      "speed_by_time_kmh": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        90.7,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "meta_warnings": []
+}

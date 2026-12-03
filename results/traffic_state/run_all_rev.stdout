@@ -1,0 +1,152 @@
+    frame 500/4091
+    frame 1000/4091
+    frame 1500/4091
+    frame 2000/4091
+    frame 2500/4091
+    frame 3000/4091
+    frame 3500/4091
+    frame 4000/4091
+[1/35] incident/10_27_22-right-200ft_South_IRX(4).MP4 (518s)
+10_27_22-right-200ft_South_IRX(4).MP4: scale 5.0 cm/px (median car = 91 px taken as 4.5 m); camera fit good on 95% of frames.
+Direction +: 20 vehicles over 164 s, 320 m of road seen. Median speed 3 km/h (85th pct 7); lowest space-mean speed in view 0 km/h; max density 351 veh/km; max flow 1220 veh/h. Congested cells (<40 km/h): 34/34, first at t=0 s, x=10 m. Stopped vehicles (>=5 s, <5 km/h): 15; id 10 at x=40.3 m from 1.3-15.6 s; id 28 at x=53.9 m from 6.8-18.1 s; id 38 at x=65.8 m from 11.0-22.2 s; id 50 at x=79.3 m from 14.4-25.6 s; id 54 at x=82.3 m from 15.1-26.9 s. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\10_27_22-right-200ft_South_IRX(4)\traffic_state_pos.png
+Direction -: 160 vehicles over 164 s, 320 m of road seen. Median speed 6 km/h (85th pct 11); lowest space-mean speed in view 0 km/h; max density 639 veh/km; max flow 5149 veh/h. Congested cells (<40 km/h): 87/87, first at t=0 s, x=280 m. Stopped vehicles (>=5 s, <5 km/h): 63; id 2 at x=292.6 m from 0.0-6.7 s; id 4 at x=294.6 m from 0.0-5.5 s; id 8 at x=288.9 m from 0.0-7.3 s; id 11 at x=296.2 m from 0.0-5.0 s; id 14 at x=286.0 m from 0.0-7.9 s. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\10_27_22-right-200ft_South_IRX(4)\traffic_state_neg.png
+WARNINGS: Camera motion fit was weak on 5% of frames; positions there are extrapolated and may drift.
+
+    frame 500/4076
+    frame 1000/4076
+    frame 1500/4076
+    frame 2000/4076
+    frame 2500/4076
+    frame 3000/4076
+    frame 3500/4076
+    frame 4000/4076
+[2/35] incident/10_27_22-right-200ft_South_IRX(5).MP4 (434s)
+10_27_22-right-200ft_South_IRX(5).MP4: scale 5.0 cm/px (median car = 90 px taken as 4.5 m); camera fit good on 100% of frames.
+Direction +: 188 vehicles over 163 s, 600 m of road seen. Median speed 2 km/h (85th pct 6); lowest space-mean speed in view 1 km/h; max density 715 veh/km; max flow 2370 veh/h. Congested cells (<40 km/h): 95/95, first at t=0 s, x=10 m. Stopped vehicles (>=5 s, <5 km/h): 153; id 2 at x=21.0 m from 0.0-6.3 s; id 5 at x=25.2 m from 0.0-9.8 s; id 11 at x=31.9 m from 0.7-9.9 s; id 18 at x=37.7 m from 3.2-11.2 s; id 22 at x=46.9 m from 4.0-16.0 s. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\10_27_22-right-200ft_South_IRX(5)\traffic_state_pos.png
+No warnings.
+
+    frame 500/4051
+    frame 1000/4051
+    frame 1500/4051
+    frame 2000/4051
+    frame 2500/4051
+    frame 3000/4051
+    frame 3500/4051
+    frame 4000/4051
+[3/35] incident/10_27_22-left-200ft_North_IRX(3).MP4 (433s)
+10_27_22-left-200ft_North_IRX(3).MP4: scale 5.0 cm/px (median car = 90 px taken as 4.5 m); camera fit good on 95% of frames.
+Direction +: 223 vehicles over 162 s, 260 m of road seen. Median speed 7 km/h (85th pct 13); lowest space-mean speed in view 0 km/h; max density 716 veh/km; max flow 6454 veh/h. Congested cells (<40 km/h): 94/94, first at t=0 s, x=220 m. Stopped vehicles (>=5 s, <5 km/h): 63; id 3 at x=232.3 m from 0.0-7.1 s; id 4 at x=225.6 m from 0.0-7.7 s; id 11 at x=216.2 m from 3.2-10.7 s; id 13 at x=214.5 m from 3.6-11.3 s; id 20 at x=210.0 m from 5.0-12.3 s. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\10_27_22-left-200ft_North_IRX(3)\traffic_state_pos.png
+WARNINGS: Camera motion fit was weak on 5% of frames; positions there are extrapolated and may drift.
+
+    frame 500/4051
+    frame 1000/4051
+    frame 1500/4051
+    frame 2000/4051
+    frame 2500/4051
+    frame 3000/4051
+    frame 3500/4051
+    frame 4000/4051
+[4/35] incident/10_27_22-left-200ft_North_IRX(6).MP4 (487s)
+10_27_22-left-200ft_North_IRX(6).MP4: scale 5.1 cm/px (median car = 88 px taken as 4.5 m); camera fit good on 100% of frames.
+Direction +: 175 vehicles over 162 s, 600 m of road seen. Median speed 3 km/h (85th pct 5); lowest space-mean speed in view 1 km/h; max density 494 veh/km; max flow 2429 veh/h. Congested cells (<40 km/h): 91/91, first at t=0 s, x=560 m. Stopped vehicles (>=5 s, <5 km/h): 136; id 13 at x=561.2 m from 1.8-9.8 s; id 44 at x=537.0 m from 9.9-15.5 s; id 46 at x=526.7 m from 11.3-19.6 s; id 48 at x=528.5 m from 12.0-18.2 s; id 58 at x=523.2 m from 13.5-19.6 s. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\10_27_22-left-200ft_North_IRX(6)\traffic_state_pos.png
+Direction -: 61 vehicles over 162 s, 600 m of road seen. Median speed 2 km/h (85th pct 5); lowest space-mean speed in view 0 km/h; max density 384 veh/km; max flow 1348 veh/h. Congested cells (<40 km/h): 69/69, first at t=0 s, x=20 m. Stopped vehicles (>=5 s, <5 km/h): 48; id 3 at x=27.4 m from 0.0-8.3 s; id 52 at x=78.4 m from 12.5-22.0 s; id 64 at x=94.9 m from 17.3-26.1 s; id 112 at x=126.2 m from 26.6-33.7 s; id 143 at x=158.5 m from 35.5-42.4 s. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\10_27_22-left-200ft_North_IRX(6)\traffic_state_neg.png
+No warnings.
+
+    frame 500/4051
+    frame 1000/4051
+    frame 1500/4051
+    frame 2000/4051
+    frame 2500/4051
+    frame 3000/4051
+    frame 3500/4051
+    frame 4000/4051
+[5/35] incident/10_27_22-left-200ft_North_IRX.MP4 (475s)
+10_27_22-left-200ft_North_IRX.MP4: scale 5.0 cm/px (median car = 90 px taken as 4.5 m); camera fit good on 95% of frames.
+Direction +: 182 vehicles over 162 s, 360 m of road seen. Median speed 5 km/h (85th pct 12); lowest space-mean speed in view 0 km/h; max density 536 veh/km; max flow 6120 veh/h. Congested cells (<40 km/h): 93/93, first at t=0 s, x=310 m. Stopped vehicles (>=5 s, <5 km/h): 71; id 4 at x=325.0 m from 0.0-8.0 s; id 31 at x=290.9 m from 16.0-21.2 s; id 32 at x=282.9 m from 16.5-22.9 s; id 33 at x=277.9 m from 17.9-24.4 s; id 36 at x=273.2 m from 19.2-25.8 s. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\10_27_22-left-200ft_North_IRX\traffic_state_pos.png
+No warnings.
+
+    frame 500/4026
+    frame 1000/4026
+    frame 1500/4026
+    frame 2000/4026
+    frame 2500/4026
+    frame 3000/4026
+    frame 3500/4026
+    frame 4000/4026
+[6/35] incident/10_27_22-left-200ft_North_IRX(4).MP4 (431s)
+10_27_22-left-200ft_North_IRX(4).MP4: scale 5.1 cm/px (median car = 89 px taken as 4.5 m); camera fit good on 95% of frames.
+Direction +: 234 vehicles over 161 s, 290 m of road seen. Median speed 8 km/h (85th pct 14); lowest space-mean speed in view 1 km/h; max density 607 veh/km; max flow 6333 veh/h. Congested cells (<40 km/h): 93/93, first at t=0 s, x=240 m. Stopped vehicles (>=5 s, <5 km/h): 66; id 2 at x=258.6 m from 0.0-6.6 s; id 8 at x=249.2 m from 1.5-8.0 s; id 13 at x=240.7 m from 3.6-10.4 s; id 15 at x=242.0 m from 3.5-9.1 s; id 17 at x=235.4 m from 4.9-11.8 s. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\10_27_22-left-200ft_North_IRX(4)\traffic_state_pos.png
+WARNINGS: Camera motion fit was weak on 5% of frames; positions there are extrapolated and may drift.
+
+    frame 500/4001
+    frame 1000/4001
+    frame 1500/4001
+    frame 2000/4001
+    frame 2500/4001
+    frame 3000/4001
+    frame 3500/4001
+    frame 4000/4001
+[7/35] incident/10_27_22-left-200ft_North_IRX(5).MP4 (414s)
+10_27_22-left-200ft_North_IRX(5).MP4: scale 5.1 cm/px (median car = 88 px taken as 4.5 m); camera fit good on 95% of frames.
+Direction +: 246 vehicles over 160 s, 320 m of road seen. Median speed 8 km/h (85th pct 13); lowest space-mean speed in view 1 km/h; max density 607 veh/km; max flow 7206 veh/h. Congested cells (<40 km/h): 95/95, first at t=0 s, x=280 m. Stopped vehicles (>=5 s, <5 km/h): 72; id 1 at x=290.2 m from 0.0-7.0 s; id 20 at x=270.7 m from 4.5-10.2 s; id 23 at x=266.4 m from 5.3-11.6 s; id 25 at x=257.5 m from 7.0-14.5 s; id 37 at x=250.5 m from 10.2-16.9 s. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\10_27_22-left-200ft_North_IRX(5)\traffic_state_pos.png
+No warnings.
+
+    frame 500/3954
+    frame 1000/3954
+    frame 1500/3954
+    frame 2000/3954
+    frame 2500/3954
+    frame 3000/3954
+    frame 3500/3954
+[8/35] incident/10_27_22-right-200ft_South_IRX(2).MP4 (396s)
+10_27_22-right-200ft_South_IRX(2).MP4: scale 4.9 cm/px (median car = 92 px taken as 4.5 m); camera fit good on 97% of frames.
+Direction -: 118 vehicles over 158 s, 100 m of road seen. Median speed 8 km/h (85th pct 11); lowest space-mean speed in view 0 km/h; max density 585 veh/km; max flow 5002 veh/h. Congested cells (<40 km/h): 84/84, first at t=0 s, x=60 m. Stopped vehicles (>=5 s, <5 km/h): 18; id 3 at x=78.2 m from 0.0-31.1 s; id 11 at x=77.5 m from 4.7-23.8 s; id 62 at x=80.2 m from 58.3-64.7 s; id 67 at x=59.5 m from 52.8-58.3 s; id 86 at x=66.7 m from 60.6-75.0 s. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\10_27_22-right-200ft_South_IRX(2)\traffic_state_neg.png
+No warnings.
+
+    frame 500/3813
+    frame 1000/3813
+    frame 1500/3813
+    frame 2000/3813
+    frame 2500/3813
+    frame 3000/3813
+    frame 3500/3813
+[10/35] incident/10_27_22-right-200ft_South_IRX(3).MP4 (374s)
+10_27_22-right-200ft_South_IRX(3).MP4: scale 4.8 cm/px (median car = 94 px taken as 4.5 m); camera fit good on 94% of frames.
+Direction -: 165 vehicles over 153 s, 180 m of road seen. Median speed 7 km/h (85th pct 11); lowest space-mean speed in view 0 km/h; max density 632 veh/km; max flow 5522 veh/h. Congested cells (<40 km/h): 79/79, first at t=0 s, x=150 m. Stopped vehicles (>=5 s, <5 km/h): 48; id 12 at x=163.1 m from 0.0-6.7 s; id 16 at x=160.7 m from 0.0-9.6 s; id 21 at x=152.6 m from 2.1-12.7 s; id 23 at x=149.3 m from 3.8-12.5 s; id 28 at x=147.8 m from 5.7-14.3 s. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\10_27_22-right-200ft_South_IRX(3)\traffic_state_neg.png
+WARNINGS: Camera motion fit was weak on 6% of frames; positions there are extrapolated and may drift.
+
+    frame 500/3325
+    frame 1000/3325
+    frame 1500/3325
+    frame 2000/3325
+    frame 2500/3325
+    frame 3000/3325
+[11/35] incident/10_27_22-right-200ft_South_IRX(6).MP4 (348s)
+10_27_22-right-200ft_South_IRX(6).MP4: scale 5.0 cm/px (median car = 91 px taken as 4.5 m); camera fit good on 100% of frames.
+Direction +: 141 vehicles over 133 s, 500 m of road seen. Median speed 3 km/h (85th pct 7); lowest space-mean speed in view 1 km/h; max density 732 veh/km; max flow 2609 veh/h. Congested cells (<40 km/h): 76/76, first at t=0 s, x=10 m. Stopped vehicles (>=5 s, <5 km/h): 99; id 3 at x=26.9 m from 0.0-8.4 s; id 5 at x=26.7 m from 0.0-7.8 s; id 6 at x=18.4 m from 0.0-6.1 s; id 9 at x=27.2 m from 0.0-8.6 s; id 10 at x=18.4 m from 0.0-6.2 s. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\10_27_22-right-200ft_South_IRX(6)\traffic_state_pos.png
+No warnings.
+
+    frame 500/1626
+    frame 1000/1626
+    frame 1500/1626
+[13/35] congestion/05_31_22-right-200ft_TA_Congested_IRX2-I275-Hillsborough.MP4 (197s)
+05_31_22-right-200ft_TA_Congested_IRX2-I275-Hillsborough.MP4: scale 5.0 cm/px (median car = 90 px taken as 4.5 m); camera fit good on 100% of frames.
+Direction +: 34 vehicles over 65 s, 310 m of road seen. Median speed 20 km/h (85th pct 30); lowest space-mean speed in view 9 km/h; max density 329 veh/km; max flow 5506 veh/h. Congested cells (<40 km/h): 37/37, first at t=0 s, x=10 m. Stopped vehicles (>=5 s, <5 km/h): 2; id 150 at x=137.1 m from 24.6-31.4 s; id 285 at x=249.6 m from 50.6-55.9 s. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\05_31_22-right-200ft_TA_Congested_IRX2-I275-Hillsborough\traffic_state_pos.png
+No warnings.
+
+    frame 500/1576
+    frame 1000/1576
+    frame 1500/1576
+[14/35] normal/05_31_22-left-200ft_AA_Free_IRX3-I275-Hillsborough.MP4 (162s)
+05_31_22-left-200ft_AA_Free_IRX3-I275-Hillsborough.MP4: scale 5.2 cm/px (median car = 86 px taken as 4.5 m); camera fit good on 100% of frames.
+Direction +: 117 vehicles over 63 s, 320 m of road seen. Median speed 35 km/h (85th pct 44); lowest space-mean speed in view 26 km/h; max density 266 veh/km; max flow 6185 veh/h. Congested cells (<40 km/h): 28/38, first at t=0 s, x=270 m. Stopped vehicles (>=5 s, <5 km/h): 1; id 223 at x=168.6 m from 25.1-32.2 s. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\05_31_22-left-200ft_AA_Free_IRX3-I275-Hillsborough\traffic_state_pos.png
+No warnings.
+
+    frame 500/1526
+    frame 1000/1526
+    frame 1500/1526
+[15/35] congestion/05_31_22-right-200ft_TA_Free_IRX-I275-Hillsborough.MP4 (177s)
+05_31_22-right-200ft_TA_Free_IRX-I275-Hillsborough.MP4: scale 4.9 cm/px (median car = 92 px taken as 4.5 m); camera fit good on 100% of frames.
+Direction +: 65 vehicles over 61 s, 290 m of road seen. Median speed 47 km/h (85th pct 74); lowest space-mean speed in view 20 km/h; max density 191 veh/km; max flow 7772 veh/h. Congested cells (<40 km/h): 9/33, first at t=0 s, x=10 m. Stopped vehicles (>=5 s, <5 km/h): 1; id 81 at x=116.6 m from 20.4-27.2 s. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\05_31_22-right-200ft_TA_Free_IRX-I275-Hillsborough\traffic_state_pos.png
+No warnings.
+

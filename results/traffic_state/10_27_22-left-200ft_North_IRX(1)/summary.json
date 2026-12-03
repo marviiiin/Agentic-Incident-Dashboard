@@ -1,0 +1,218 @@
+{
+  "video": "data\\master\\videos\\darts_35\\incident\\10_27_22-left-200ft_North_IRX(1).MP4",
+  "meta": {
+    "fps": 25.0,
+    "m_per_px": 0.05067832645769784,
+    "scale_source": "median car = 89 px taken as 4.5 m",
+    "axis_deg": 1.4626772783416164,
+    "n_frames": 3926,
+    "duration_s": 157.04,
+    "n_tracks": 155,
+    "n_segments": 162,
+    "camera_fit_ok_frac": 0.9814060112073357,
+    "warnings": []
+  },
+  "directions": [
+    {
+      "direction": "+",
+      "vehicles": 155,
+      "road_seen_m": 180.0,
+      "median_speed_kmh": 10.847750033755016,
+      "p85_speed_kmh": 14.14274257997371,
+      "min_space_mean_speed_kmh": 0.3918834653873757,
+      "max_density_veh_km": 450.53417225723547,
+      "max_flow_veh_h": 5027.924301693654,
+      "observed_cells": 91,
+      "congested_cells": 91,
+      "first_congested_cell": {
+        "t_s": 0.0,
+        "x_m": 140.0
+      },
+      "stopped_vehicles": [
+        {
+          "id": 256,
+          "from_s": 117.9,
+          "to_s": 129.2,
+          "x_m": 105.2,
+          "lateral_m": 14.7
+        },
+        {
+          "id": 271,
+          "from_s": 124.4,
+          "to_s": 135.4,
+          "x_m": 96.0,
+          "lateral_m": 14.8
+        },
+        {
+          "id": 284,
+          "from_s": 128.3,
+          "to_s": 139.8,
+          "x_m": 85.6,
+          "lateral_m": 17.8
+        },
+        {
+          "id": 285,
+          "from_s": 128.1,
+          "to_s": 137.4,
+          "x_m": 90.0,
+          "lateral_m": 11.7
+        },
+        {
+          "id": 288,
+          "from_s": 130.1,
+          "to_s": 138.4,
+          "x_m": 85.9,
+          "lateral_m": 14.8
+        },
+        {
+          "id": 291,
+          "from_s": 132.0,
+          "to_s": 139.8,
+          "x_m": 80.9,
+          "lateral_m": 15.4
+        },
+        {
+          "id": 293,
+          "from_s": 133.7,
+          "to_s": 141.6,
+          "x_m": 75.0,
+          "lateral_m": 17.9
+        },
+        {
+          "id": 294,
+          "from_s": 133.8,
+          "to_s": 141.7,
+          "x_m": 75.0,
+          "lateral_m": 15.2
+        },
+        {
+          "id": 296,
+          "from_s": 134.1,
+          "to_s": 144.1,
+          "x_m": 70.6,
+          "lateral_m": 11.8
+        },
+        {
+          "id": 300,
+          "from_s": 135.2,
+          "to_s": 143.0,
+          "x_m": 70.8,
+          "lateral_m": 18.0
+        },
+        {
+          "id": 305,
+          "from_s": 135.8,
+          "to_s": 147.3,
+          "x_m": 62.7,
+          "lateral_m": 14.8
+        },
+        {
+          "id": 308,
+          "from_s": 136.9,
+          "to_s": 145.0,
+          "x_m": 64.6,
+          "lateral_m": 18.0
+        },
+        {
+          "id": 313,
+          "from_s": 139.0,
+          "to_s": 146.9,
+          "x_m": 57.9,
+          "lateral_m": 18.0
+        },
+        {
+          "id": 316,
+          "from_s": 139.7,
+          "to_s": 149.7,
+          "x_m": 52.1,
+          "lateral_m": 12.4
+        },
+        {
+          "id": 317,
+          "from_s": 141.0,
+          "to_s": 149.0,
+          "x_m": 51.1,
+          "lateral_m": 18.4
+        },
+        {
+          "id": 318,
+          "from_s": 141.7,
+          "to_s": 153.3,
+          "x_m": 42.6,
+          "lateral_m": 14.8
+        },
+        {
+          "id": 323,
+          "from_s": 142.8,
+          "to_s": 151.0,
+          "x_m": 44.7,
+          "lateral_m": 18.0
+        },
+        {
+          "id": 327,
+          "from_s": 144.4,
+          "to_s": 152.3,
+          "x_m": 39.4,
+          "lateral_m": 18.4
+        },
+        {
+          "id": 329,
+          "from_s": 144.5,
+          "to_s": 155.7,
+          "x_m": 32.3,
+          "lateral_m": 11.9
+        },
+        {
+          "id": 333,
+          "from_s": 146.3,
+          "to_s": 154.4,
+          "x_m": 33.0,
+          "lateral_m": 18.1
+        },
+        {
+          "id": 336,
+          "from_s": 147.0,
+          "to_s": 155.3,
+          "x_m": 29.8,
+          "lateral_m": 15.2
+        },
+        {
+          "id": 337,
+          "from_s": 148.0,
+          "to_s": 156.3,
+          "x_m": 27.2,
+          "lateral_m": 18.3
+        },
+        {
+          "id": 340,
+          "from_s": 149.7,
+          "to_s": 157.0,
+          "x_m": 21.6,
+          "lateral_m": 18.6
+        },
+        {
+          "id": 341,
+          "from_s": 149.7,
+          "to_s": 157.0,
+          "x_m": 20.8,
+          "lateral_m": 15.8
+        },
+        {
+          "id": 342,
+          "from_s": 150.4,
+          "to_s": 157.0,
+          "x_m": 18.5,
+          "lateral_m": 12.9
+        },
+        {
+          "id": 343,
+          "from_s": 151.4,
+          "to_s": 157.0,
+          "x_m": 15.6,
+          "lateral_m": 18.3
+        }
+      ],
+      "figure": "C:\\Users\\okmar\\Desktop\\fall26\\AI in Mobility\\project\\titan\\results\\traffic_state\\10_27_22-left-200ft_North_IRX(1)\\traffic_state_pos.png"
+    }
+  ]
+}

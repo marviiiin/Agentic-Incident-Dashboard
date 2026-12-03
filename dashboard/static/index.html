@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agentic incident detection · thermal drone video</title>
+<style>
+  :root {
+    --bg: #F6F5F1; --panel: #FFFFFF; --ink: #1D1F23; --muted: #5F646D; --line: #E3E1DA;
+    --accent: #1F5FA8; --accent-soft: #E6EEF8;
+    --normal: #2E7D4F; --congestion: #B7791F; --incident: #B3362F;
+    --mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.5 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  header { display: flex; align-items: baseline; gap: 16px; padding: 16px 24px;
+           border-bottom: 1px solid var(--line); background: var(--panel); }
+  header h1 { font-size: 19px; margin: 0; font-weight: 650; }
+  header span { color: var(--muted); font-size: 14px; }
+  main { display: grid; grid-template-columns: minmax(380px, 5fr) minmax(460px, 7fr);
+         gap: 16px; padding: 16px 24px 32px; max-width: 1800px; margin: 0 auto; }
+  .col { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+  .card h2 { font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted);
+             margin: 0 0 10px; font-weight: 600; }
+  .card h2 small { text-transform: none; letter-spacing: 0; font-weight: 400; }
+  select, input, button, textarea { font: inherit; }
+  select, input[type=number], textarea {
+    border: 1px solid var(--line); border-radius: 6px; padding: 7px 9px; background: #fff; color: var(--ink); }
+  select:focus-visible, input:focus-visible, textarea:focus-visible, button:focus-visible {
+    outline: 2px solid var(--accent); outline-offset: 1px; }
+  button { border: 1px solid var(--accent); background: var(--accent); color: #fff; border-radius: 6px;
+           padding: 7px 14px; cursor: pointer; font-weight: 600; }
+  button.ghost { background: #fff; color: var(--accent); }
+  button:disabled { opacity: .5; cursor: default; }
+  #videoSel { width: 100%; }
+  video { width: 100%; border-radius: 8px; background: #000; margin-top: 10px; display: block; }
+  .meta { color: var(--muted); font-size: 13px; margin-top: 6px; }
+  .pill { display: inline-block; padding: 1px 9px; border-radius: 999px; font-size: 12.5px;
+          font-weight: 600; color: #fff; }
+  .pill.normal { background: var(--normal); } .pill.congestion { background: var(--congestion); }
+  .pill.incident { background: var(--incident); }
+  .bars { display: grid; grid-template-columns: 96px 1fr 48px; gap: 6px 10px; align-items: center; }
+  .bar { height: 12px; background: #EEECE6; border-radius: 3px; overflow: hidden; }
+  .bar > i { display: block; height: 100%; border-radius: 0 3px 3px 0; }
+  .num { font-variant-numeric: tabular-nums; text-align: right; font-size: 14px; }
+  pre.tool { white-space: pre-wrap; font: 13px/1.5 var(--mono); margin: 0; color: #2A2D33; }
+  .figtabs { display: flex; gap: 6px; margin-bottom: 8px; }
+  .figtabs button { padding: 4px 12px; }
+  #fig { width: 100%; border: 1px solid var(--line); border-radius: 6px; display: block; }
+  .qgrid { display: grid; grid-template-columns: repeat(3, auto) 1fr; gap: 8px 12px; align-items: center; }
+  .qgrid label { font-size: 13px; color: var(--muted); }
+  .qgrid input { width: 92px; }
+  .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px; }
+  .tile { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+  .tile b { display: block; font-size: 24px; font-variant-numeric: tabular-nums; font-weight: 650; }
+  .tile span { font-size: 12.5px; color: var(--muted); }
+  .qnote { font-size: 13.5px; color: var(--muted); margin-top: 10px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  .chip { border: 1px solid var(--line); background: #FAFAF7; color: var(--ink); font-weight: 500;
+          padding: 4px 10px; border-radius: 999px; font-size: 13px; }
+  .chip:hover { border-color: var(--accent); color: var(--accent); }
+  .ask { display: flex; gap: 8px; }
+  .ask textarea { flex: 1; resize: vertical; min-height: 42px; }
+  #feed { margin-top: 12px; display: flex; flex-direction: column; gap: 8px; max-height: 640px; overflow: auto; }
+  .q { align-self: flex-end; background: var(--accent-soft); border-radius: 10px 10px 2px 10px;
+       padding: 8px 12px; max-width: 85%; }
+  .step { border-left: 3px solid var(--line); padding: 2px 0 2px 10px; font-size: 13.5px; color: var(--muted); }
+  .step b { color: var(--ink); font-family: var(--mono); font-size: 13px; }
+  .step details { margin-top: 2px; }
+  .step summary { cursor: pointer; font-size: 12.5px; }
+  .step pre { white-space: pre-wrap; font: 12.5px/1.45 var(--mono); margin: 4px 0 0; color: #33363C; }
+  .step img { max-width: 220px; border-radius: 4px; margin: 4px 4px 0 0; border: 1px solid var(--line); }
+  .thought { font-style: italic; }
+  .a { background: #fff; border: 1px solid var(--line); border-radius: 10px 10px 10px 2px; padding: 10px 14px; }
+  .a table { border-collapse: collapse; margin: 6px 0; font-size: 14px; }
+  .a th, .a td { border-bottom: 1px solid var(--line); padding: 4px 10px; text-align: left; }
+  .a p { margin: 0 0 6px; }
+  .a .foot { font-size: 12px; color: var(--muted); margin-top: 6px; }
+  .err { color: var(--incident); font-size: 14px; }
+  .working { color: var(--muted); font-size: 13px; }
+  .working::after { content: " ●"; animation: blink 1s infinite; }
+  @keyframes blink { 50% { opacity: .2; } }
+  @media (max-width: 1100px) { main { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Agentic incident detection</h1>
+  <span>thermal drone video → trajectories → traffic state → incident check → agent</span>
+</header>
+<main>
+  <div class="col">
+    <section class="card">
+      <h2>Video</h2>
+      <select id="videoSel" aria-label="Choose a video"></select>
+      <video id="player" controls muted preload="metadata"></video>
+      <div class="meta" id="vmeta"></div>
+    </section>
+    <section class="card">
+      <h2>Incident check <small>tool 2 · traffic-flow theory</small></h2>
+      <pre class="tool" id="incident"></pre>
+    </section>
+    <section class="card">
+      <h2>Traffic state <small>tool 1 · Edie's definitions</small></h2>
+      <pre class="tool" id="tstate"></pre>
+    </section>
+  </div>
+
+  <div class="col">
+    <section class="card">
+      <h2>Time-space diagram and flow-density diagram</h2>
+      <div class="figtabs" id="figtabs"></div>
+      <img id="fig" alt="Time-space diagram of vehicle trajectories coloured by speed, and the flow-density diagram with one dot per observed Edie cell">
+    </section>
+
+    <section class="card">
+      <h2>Query the traffic state <small>Edie k, q, v over a time-space region · instant, no AI</small></h2>
+      <div class="qgrid">
+        <label for="qdir">Direction</label>
+        <select id="qdir"></select>
+        <span></span><span></span>
+        <label>Time (s)</label>
+        <input type="number" id="qt0" aria-label="time from (s)" step="5">
+        <input type="number" id="qt1" aria-label="time to (s)" step="5">
+        <span></span>
+        <label>Road (m)</label>
+        <input type="number" id="qx0" aria-label="road from (m)" step="10">
+        <input type="number" id="qx1" aria-label="road to (m)" step="10">
+        <span><button id="qrun">Query</button> <button class="ghost" id="qall">Whole video</button></span>
+      </div>
+      <div id="qout"></div>
+    </section>
+
+    <section class="card">
+      <h2>Ask the agent <small>Claude with the traffic-flow tools and the video</small></h2>
+      <div class="chips" id="chips"></div>
+      <div class="ask">
+        <textarea id="question" rows="2" placeholder="e.g. What was the density and flow in direction − between 20 and 40 s? Where is traffic slowest?"></textarea>
+        <div style="display:flex; flex-direction:column; gap:6px;">
+          <button id="askBtn">Ask</button>
+          <button class="ghost" id="reviewBtn" title="Run the full agent classification on this video">Review video</button>
+        </div>
+      </div>
+      <div id="feed" aria-live="polite"></div>
+    </section>
+  </div>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+let current = null, chatId = null, busy = false;
+
+const CHIPS = [
+  "What is the traffic state in each direction?",
+  "What was the density and flow in direction − between 20 and 40 s?",
+  "Are there stopped vehicles? Where and for how long?",
+  "Where is the slowest traffic, and is it a fixed bottleneck or a moving wave?",
+  "Is there an incident? When and where, and what is the delay?",
+  "Show me the stopped vehicle and tell me what it is.",
+];
+
+function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+
+function md(text) {           // small markdown: paragraphs, **bold**, bullet lists, tables
+  const lines = text.split("\n"); let html = "", i = 0;
+  const inline = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/`([^`]+)`/g, "<code>$1</code>");
+  while (i < lines.length) {
+    const l = lines[i];
+    if (/^\s*\|/.test(l)) {
+      const rows = []; while (i < lines.length && /^\s*\|/.test(lines[i])) rows.push(lines[i++]);
+      const cells = (r) => r.trim().replace(/^\||\|$/g, "").split("|").map((c) => c.trim());
+      html += "<table>" + rows.filter((r) => !/^\s*\|[\s:|-]+\|\s*$/.test(r)).map((r, k) =>
+        "<tr>" + cells(r).map((c) => k === 0 ? `<th>${inline(c)}</th>` : `<td>${inline(c)}</td>`).join("") + "</tr>").join("") + "</table>";
+      continue;
+    }
+    if (/^\s*[-*] /.test(l)) {
+      html += "<ul>"; while (i < lines.length && /^\s*[-*] /.test(lines[i])) html += `<li>${inline(lines[i++].replace(/^\s*[-*] /, ""))}</li>`;
+      html += "</ul>"; continue;
+    }
+    if (/^#+ /.test(l)) { html += `<p><b>${inline(l.replace(/^#+ /, ""))}</b></p>`; i++; continue; }
+    if (l.trim()) html += `<p>${inline(l)}</p>`;
+    i++;
+  }
+  return html;
+}
+
+async function loadVideos() {
+  const vids = await (await fetch("/api/videos")).json();
+  $("videoSel").innerHTML = vids.map((v) =>
+    `<option value="${v.id}" ${v.ready ? "" : "disabled"}>${v.id} · ${esc(v.name)} — labelled ${v.label}</option>`).join("");
+  const rr = vids.find((v) => v.name.includes("Road_Ranger_3"));
+  if (rr) $("videoSel").value = rr.id;
+  $("chips").innerHTML = CHIPS.map((c) => `<button class="chip">${esc(c)}</button>`).join("");
+  document.querySelectorAll(".chip").forEach((b) => b.onclick = () => { $("question").value = b.textContent; ask(); });
+  selectVideo();
+}
+
+async function selectVideo() {
+  const vid = $("videoSel").value;
+  const d = await (await fetch(`/api/video/${vid}`)).json();
+  current = d; chatId = null; $("feed").innerHTML = "";
+  $("player").src = `/media/${vid}`;
+  $("vmeta").innerHTML = `DARTS label: <span class="pill ${d.label}">${d.label}</span>`;
+  $("incident").textContent = d.incident;
+  $("tstate").textContent = d.traffic_state;
+  // figures
+  $("figtabs").innerHTML = d.figures.map((f, i) =>
+    `<button class="${i ? "ghost" : ""}" data-src="${f}">Direction ${f.includes("_pos") ? "+" : "−"}</button>`).join("");
+  document.querySelectorAll("#figtabs button").forEach((b) => b.onclick = () => {
+    document.querySelectorAll("#figtabs button").forEach((x) => x.classList.add("ghost"));
+    b.classList.remove("ghost"); $("fig").src = b.dataset.src;
+  });
+  $("fig").src = d.figures[0] || "";
+  // query defaults
+  const dirs = Object.keys(d.extent);
+  $("qdir").innerHTML = dirs.map((k) => `<option value="${k}">${k === "+" ? "+" : "−"}</option>`).join("");
+  $("qdir").onchange = setRange; setRange(); $("qout").innerHTML = "";
+}
+
+function setRange() {
+  const e = current.extent[$("qdir").value]; if (!e) return;
+  $("qt0").value = e.t[0]; $("qt1").value = e.t[1]; $("qx0").value = e.x[0]; $("qx1").value = e.x[1];
+}
+
+async function runQuery() {
+  const body = { video_id: current.id, direction: $("qdir").value,
+    t_from: +$("qt0").value, t_to: +$("qt1").value, x_from: +$("qx0").value, x_to: +$("qx1").value };
+  const r = await fetch("/api/query", { method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body) });
+  const d = await r.json();
+  if (d.error) { $("qout").innerHTML = `<p class="err">${esc(d.error)}</p>`; return; }
+  if (d.note) { $("qout").innerHTML = `<p class="qnote">${d.cells_observed} of ${d.cells_in_region} cells observed. ${esc(d.note)}</p>`; return; }
+  const cls = d.state === "congested" ? "congestion" : "normal";
+  $("qout").innerHTML = `
+    <div class="tiles">
+      <div class="tile"><span>Density k</span><b>${d.density_veh_km}</b><span>veh/km, all lanes</span></div>
+      <div class="tile"><span>Flow q</span><b>${d.flow_veh_h.toLocaleString()}</b><span>veh/h, all lanes</span></div>
+      <div class="tile"><span>Space-mean speed v = q/k</span><b>${d.space_mean_speed_kmh}</b><span>km/h</span></div>
+      <div class="tile"><span>State</span><b style="font-size:18px; margin:6px 0 4px"><span class="pill ${cls}">${d.state}</span></b><span>${d.congested_cells} cell(s) under 40 km/h</span></div>
+    </div>
+    <p class="qnote">${d.cells_observed} of ${d.cells_in_region} cells (5 s × 10 m) were observed.
+      Slowest cell ${d.slowest_cell.speed_kmh} km/h at t = ${d.slowest_cell.t_s} s, x = ${d.slowest_cell.x_m} m;
+      densest ${d.densest_cell.density_veh_km} veh/km at t = ${d.densest_cell.t_s} s, x = ${d.densest_cell.x_m} m.
+      Up to ${d.max_vehicles_in_one_cell} vehicles in one cell. Distances assume a 4.5 m median car.</p>`;
+}
+
+function add(html, cls) { const el = document.createElement("div"); el.className = cls; el.innerHTML = html; $("feed").appendChild(el); $("feed").scrollTop = 1e9; return el; }
+
+async function stream(url, body) {
+  busy = true; $("askBtn").disabled = $("reviewBtn").disabled = true;
+  const wait = add("Working", "working");
+  try {
+    const r = await fetch(url, { method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body) });
+    if (r.headers.get("X-Chat-Id")) chatId = r.headers.get("X-Chat-Id");
+    const reader = r.body.getReader(), dec = new TextDecoder(); let buf = "";
+    for (;;) {
+      const { value, done } = await reader.read(); if (done) break;
+      buf += dec.decode(value, { stream: true });
+      let k; while ((k = buf.indexOf("\n\n")) >= 0) {
+        const raw = buf.slice(0, k); buf = buf.slice(k + 2);
+        const ev = (raw.match(/^event: (.*)$/m) || [])[1], data = JSON.parse((raw.match(/^data: (.*)$/m) || [])[1] || "{}");
+        $("feed").appendChild(wait);
+        if (ev === "thought") add(esc(data.text), "step thought");
+        else if (ev === "tool") add(`→ calls <b>${esc(data.name)}</b> ${esc(JSON.stringify(data.input))}`, "step");
+        else if (ev === "tool_result") {
+          const last = $("feed").querySelectorAll(".step:not(.thought)");
+          const el = last[last.length - 1] || add("", "step");
+          el.innerHTML += `<details><summary>result</summary><pre>${esc(data.text)}</pre>${(data.images || []).map((b) => `<img alt="image the agent looked at" src="data:image/jpeg;base64,${b}">`).join("")}</details>`;
+        }
+        else if (ev === "answer") add(md(data.text) + `<div class="foot">${data.turns} step(s) · ${data.seconds} s</div>`, "a");
+        else if (ev === "error") add(esc(data.message), "err");
+      }
+    }
+  } catch (e) { add(esc(String(e)), "err"); }
+  wait.remove(); busy = false; $("askBtn").disabled = $("reviewBtn").disabled = false;
+}
+
+function ask() {
+  const q = $("question").value.trim(); if (!q || busy) return;
+  add(esc(q), "q"); $("question").value = "";
+  stream("/api/ask", { video_id: current.id, question: q, chat_id: chatId });
+}
+
+$("videoSel").onchange = selectVideo;
+$("qrun").onclick = runQuery;
+$("qall").onclick = () => { setRange(); runQuery(); };
+$("askBtn").onclick = ask;
+$("reviewBtn").onclick = () => { if (busy) return; add("Review this video and classify it.", "q"); stream("/api/review", { video_id: current.id }); };
+$("question").addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); ask(); } });
+loadVideos();
+</script>
+</body>
+</html>

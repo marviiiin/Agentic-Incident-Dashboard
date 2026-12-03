@@ -1,0 +1,78 @@
+{
+  "video": "C:\\Users\\okmar\\Desktop\\fall26\\AI in Mobility\\project\\titan\\data\\master\\videos\\darts_35\\incident\\left-4_20_22_Road_Ranger_Incident_2_3.MP4",
+  "meta": {
+    "fps": 25.0,
+    "m_per_px": 0.0727137898766453,
+    "scale_source": "median car = 62 px taken as 4.5 m",
+    "axis_deg": -1.0015093566121696,
+    "n_frames": 828,
+    "duration_s": 33.12,
+    "n_tracks": 34,
+    "n_segments": 36,
+    "camera_fit_ok_frac": 1.0,
+    "warnings": []
+  },
+  "directions": [
+    {
+      "direction": "+",
+      "vehicles": 30,
+      "road_seen_m": 170.0,
+      "median_speed_kmh": 12.95320625871012,
+      "p85_speed_kmh": 30.024427810105447,
+      "min_space_mean_speed_kmh": 8.531674701220933,
+      "max_density_veh_km": 438.768182767018,
+      "max_flow_veh_h": 5446.6394115185685,
+      "observed_cells": 28,
+      "congested_cells": 28,
+      "first_congested_cell": {
+        "t_s": 0.0,
+        "x_m": 10.0
+      },
+      "stopped_vehicles": [
+        {
+          "id": 34,
+          "from_s": 10.7,
+          "to_s": 27.4,
+          "x_m": 90.3,
+          "lateral_m": 12.7
+        },
+        {
+          "id": 45,
+          "from_s": 13.2,
+          "to_s": 29.2,
+          "x_m": 96.8,
+          "lateral_m": 13.1
+        },
+        {
+          "id": 53,
+          "from_s": 16.7,
+          "to_s": 31.4,
+          "x_m": 108.7,
+          "lateral_m": 13.5
+        },
+        {
+          "id": 61,
+          "from_s": 18.3,
+          "to_s": 33.1,
+          "x_m": 117.4,
+          "lateral_m": 13.4
+        }
+      ],
+      "figure": "C:\\Users\\okmar\\Desktop\\fall26\\AI in Mobility\\project\\titan\\results\\traffic_state\\left-4_20_22_Road_Ranger_Incident_2_3\\traffic_state_pos.png"
+    },
+    {
+      "direction": "-",
+      "vehicles": 4,
+      "road_seen_m": 170.0,
+      "median_speed_kmh": 85.339242890479,
+      "p85_speed_kmh": 90.57334678856388,
+      "min_space_mean_speed_kmh": 57.457521746350864,
+      "max_density_veh_km": 19.899342339450655,
+      "max_flow_veh_h": 1809.8936203168423,
+      "observed_cells": 9,
+      "congested_cells": 0,
+      "stopped_vehicles": [],
+      "figure": "C:\\Users\\okmar\\Desktop\\fall26\\AI in Mobility\\project\\titan\\results\\traffic_state\\left-4_20_22_Road_Ranger_Incident_2_3\\traffic_state_neg.png"
+    }
+  ]
+}

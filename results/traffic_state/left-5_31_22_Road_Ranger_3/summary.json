@@ -1,0 +1,57 @@
+{
+  "video": "data\\master\\videos\\darts_35\\incident\\left-5_31_22_Road_Ranger_3.MP4",
+  "meta": {
+    "fps": 25.0,
+    "m_per_px": 0.07758669677753387,
+    "scale_source": "median car = 58 px taken as 4.5 m",
+    "axis_deg": 0.5548125007168664,
+    "n_frames": 2150,
+    "duration_s": 86.0,
+    "n_tracks": 189,
+    "n_segments": 186,
+    "camera_fit_ok_frac": 1.0,
+    "warnings": []
+  },
+  "directions": [
+    {
+      "direction": "+",
+      "vehicles": 95,
+      "road_seen_m": 400.0,
+      "median_speed_kmh": 63.131329039879574,
+      "p85_speed_kmh": 74.2634851143318,
+      "min_space_mean_speed_kmh": 48.01144909323597,
+      "max_density_veh_km": 145.2818954624432,
+      "max_flow_veh_h": 7251.72592809423,
+      "observed_cells": 79,
+      "congested_cells": 0,
+      "stopped_vehicles": [],
+      "figure": "C:\\Users\\okmar\\Desktop\\fall26\\AI in Mobility\\project\\titan\\results\\traffic_state\\left-5_31_22_Road_Ranger_3\\traffic_state_pos.png"
+    },
+    {
+      "direction": "-",
+      "vehicles": 89,
+      "road_seen_m": 400.0,
+      "median_speed_kmh": 84.28224612791296,
+      "p85_speed_kmh": 103.2871071622299,
+      "min_space_mean_speed_kmh": 46.611016014969636,
+      "max_density_veh_km": 149.00743747949588,
+      "max_flow_veh_h": 6152.835852409693,
+      "observed_cells": 67,
+      "congested_cells": 1,
+      "first_congested_cell": {
+        "t_s": 25.0,
+        "x_m": 240.0
+      },
+      "stopped_vehicles": [
+        {
+          "id": 238,
+          "from_s": 25.9,
+          "to_s": 35.9,
+          "x_m": 248.9,
+          "lateral_m": -28.0
+        }
+      ],
+      "figure": "C:\\Users\\okmar\\Desktop\\fall26\\AI in Mobility\\project\\titan\\results\\traffic_state\\left-5_31_22_Road_Ranger_3\\traffic_state_neg.png"
+    }
+  ]
+}

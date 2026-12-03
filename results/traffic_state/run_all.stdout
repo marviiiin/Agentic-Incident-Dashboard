@@ -1,0 +1,170 @@
+    frame 500/1505
+    frame 1000/1505
+    frame 1500/1505
+[3/35] incident/20240417_143024-Omission.mp4 (191s)
+20240417_143024-Omission.mp4: scale 4.9 cm/px (median car = 91 px taken as 4.5 m); camera fit good on 99% of frames.
+Direction +: 33 vehicles over 50 s, 190 m of road seen. Median speed 96 km/h (85th pct 105); lowest space-mean speed in view 78 km/h; max density 59 veh/km; max flow 5870 veh/h. Congested cells (<40 km/h): 0/26. Stopped vehicles (>=5 s, <5 km/h): 0. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\20240417_143024-Omission\traffic_state_pos.png
+No warnings.
+
+    frame 500/3205
+    frame 1000/3205
+    frame 1500/3205
+    frame 2000/3205
+    frame 2500/3205
+    frame 3000/3205
+[4/35] incident/20240417_142701-Omission.mp4 (419s)
+20240417_142701-Omission.mp4: scale 5.5 cm/px (median car = 82 px taken as 4.5 m); camera fit good on 99% of frames.
+Direction +: 72 vehicles over 110 s, 430 m of road seen. Median speed 83 km/h (85th pct 98); lowest space-mean speed in view 0 km/h; max density 73 veh/km; max flow 6187 veh/h. Congested cells (<40 km/h): 3/64, first at t=55 s, x=200 m. Stopped vehicles (>=5 s, <5 km/h): 0. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\20240417_142701-Omission\traffic_state_pos.png
+Direction -: 7 vehicles over 110 s, 430 m of road seen. Median speed 75 km/h (85th pct 93); lowest space-mean speed in view 68 km/h; max density 20 veh/km; max flow 1657 veh/h. Congested cells (<40 km/h): 0/17. Stopped vehicles (>=5 s, <5 km/h): 0. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\20240417_142701-Omission\traffic_state_neg.png
+WARNINGS: 77 track breaks (ID switches or jumps) for 95 tracks; flow counts may be inflated.
+
+    frame 500/2023
+    frame 1000/2023
+    frame 1500/2023
+    frame 2000/2023
+[5/35] incident/20240417_141810-Omission.mp4 (194s)
+20240417_141810-Omission.mp4: scale 4.8 cm/px (median car = 95 px taken as 4.5 m); camera fit good on 99% of frames.
+Direction +: 10 vehicles over 67 s, 110 m of road seen. Median speed 83 km/h (85th pct 99); lowest space-mean speed in view 80 km/h; max density 59 veh/km; max flow 4513 veh/h. Congested cells (<40 km/h): 0/10. Stopped vehicles (>=5 s, <5 km/h): 0. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\20240417_141810-Omission\traffic_state_pos.png
+WARNINGS: 6 track breaks (ID switches or jumps) for 13 tracks; flow counts may be inflated.
+
+    frame 500/3588
+    frame 1000/3588
+    frame 1500/3588
+    frame 2000/3588
+    frame 2500/3588
+    frame 3000/3588
+    frame 3500/3588
+[6/35] incident/20240417_142620-Omission.mp4 (370s)
+20240417_142620-Omission.mp4: scale 5.7 cm/px (median car = 79 px taken as 4.5 m); camera fit good on 99% of frames.
+Direction +: 95 vehicles over 121 s, 490 m of road seen. Median speed 89 km/h (85th pct 103); lowest space-mean speed in view 0 km/h; max density 79 veh/km; max flow 6327 veh/h. Congested cells (<40 km/h): 2/78, first at t=100 s, x=380 m. Stopped vehicles (>=5 s, <5 km/h): 0. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\20240417_142620-Omission\traffic_state_pos.png
+Direction -: 9 vehicles over 121 s, 490 m of road seen. Median speed 80 km/h (85th pct 104); lowest space-mean speed in view 54 km/h; max density 17 veh/km; max flow 1312 veh/h. Congested cells (<40 km/h): 1/24, first at t=35 s, x=330 m. Stopped vehicles (>=5 s, <5 km/h): 0. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\20240417_142620-Omission\traffic_state_neg.png
+WARNINGS: 83 track breaks (ID switches or jumps) for 122 tracks; flow counts may be inflated.
+
+    frame 500/3650
+    frame 1000/3650
+    frame 1500/3650
+    frame 2000/3650
+    frame 2500/3650
+    frame 3000/3650
+    frame 3500/3650
+[7/35] incident/20240417_142741-Omission.mp4 (450s)
+20240417_142741-Omission.mp4: scale 5.4 cm/px (median car = 84 px taken as 4.5 m); camera fit good on 99% of frames.
+Direction +: 76 vehicles over 123 s, 490 m of road seen. Median speed 89 km/h (85th pct 102); lowest space-mean speed in view 0 km/h; max density 81 veh/km; max flow 6176 veh/h. Congested cells (<40 km/h): 3/70, first at t=25 s, x=90 m. Stopped vehicles (>=5 s, <5 km/h): 0. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\20240417_142741-Omission\traffic_state_pos.png
+WARNINGS: 61 track breaks (ID switches or jumps) for 89 tracks; flow counts may be inflated.
+
+    frame 500/826
+[8/35] incident/09_10_21-left-200_90_IRX.MP4 (102s)
+09_10_21-left-200_90_IRX.MP4: scale 5.3 cm/px (median car = 85 px taken as 4.5 m); camera fit good on 99% of frames.
+Direction +: 50 vehicles over 33 s, 140 m of road seen. Median speed 83 km/h (85th pct 88); lowest space-mean speed in view 75 km/h; max density 111 veh/km; max flow 9103 veh/h. Congested cells (<40 km/h): 0/20. Stopped vehicles (>=5 s, <5 km/h): 0. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\09_10_21-left-200_90_IRX\traffic_state_pos.png
+Direction -: 28 vehicles over 33 s, 140 m of road seen. Median speed 71 km/h (85th pct 92); lowest space-mean speed in view 0 km/h; max density 99 veh/km; max flow 7483 veh/h. Congested cells (<40 km/h): 0/18. Stopped vehicles (>=5 s, <5 km/h): 0. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\09_10_21-left-200_90_IRX\traffic_state_neg.png
+No warnings.
+
+    frame 500/2351
+    frame 1000/2351
+    frame 1500/2351
+    frame 2000/2351
+[10/35] incident/20240417_142943-Omission.mp4 (261s)
+20240417_142943-Omission.mp4: scale 4.9 cm/px (median car = 91 px taken as 4.5 m); camera fit good on 99% of frames.
+Direction +: 64 vehicles over 78 s, 290 m of road seen. Median speed 92 km/h (85th pct 103); lowest space-mean speed in view 74 km/h; max density 78 veh/km; max flow 6600 veh/h. Congested cells (<40 km/h): 0/43. Stopped vehicles (>=5 s, <5 km/h): 0. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\20240417_142943-Omission\traffic_state_pos.png
+No warnings.
+
+    frame 500/3487
+    frame 1000/3487
+    frame 1500/3487
+    frame 2000/3487
+    frame 2500/3487
+    frame 3000/3487
+[11/35] incident/20240417_142822-Omission.mp4 (420s)
+20240417_142822-Omission.mp4: scale 5.2 cm/px (median car = 87 px taken as 4.5 m); camera fit good on 100% of frames.
+Direction +: 78 vehicles over 116 s, 460 m of road seen. Median speed 91 km/h (85th pct 103); lowest space-mean speed in view 46 km/h; max density 89 veh/km; max flow 8351 veh/h. Congested cells (<40 km/h): 1/61, first at t=0 s, x=30 m. Stopped vehicles (>=5 s, <5 km/h): 0. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\20240417_142822-Omission\traffic_state_pos.png
+WARNINGS: 44 track breaks (ID switches or jumps) for 89 tracks; flow counts may be inflated.
+
+    frame 500/3755
+    frame 1000/3755
+    frame 1500/3755
+    frame 2000/3755
+    frame 2500/3755
+    frame 3000/3755
+    frame 3500/3755
+[12/35] incident/20240417_142540-Omission.mp4 (404s)
+20240417_142540-Omission.mp4: scale 5.8 cm/px (median car = 77 px taken as 4.5 m); camera fit good on 99% of frames.
+Direction +: 104 vehicles over 125 s, 560 m of road seen. Median speed 91 km/h (85th pct 105); lowest space-mean speed in view 0 km/h; max density 83 veh/km; max flow 6234 veh/h. Congested cells (<40 km/h): 4/79, first at t=40 s, x=210 m. Stopped vehicles (>=5 s, <5 km/h): 0. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\20240417_142540-Omission\traffic_state_pos.png
+WARNINGS: 70 track breaks (ID switches or jumps) for 121 tracks; flow counts may be inflated.
+
+    frame 500/4036
+    frame 1000/4036
+    frame 1500/4036
+    frame 2000/4036
+    frame 2500/4036
+    frame 3000/4036
+    frame 3500/4036
+    frame 4000/4036
+[14/35] incident/20240417_141527-Omission.mp4 (419s)
+20240417_141527-Omission.mp4: scale 5.4 cm/px (median car = 84 px taken as 4.5 m); camera fit good on 99% of frames.
+Direction +: 102 vehicles over 133 s, 550 m of road seen. Median speed 97 km/h (85th pct 104); lowest space-mean speed in view 0 km/h; max density 86 veh/km; max flow 7694 veh/h. Congested cells (<40 km/h): 3/82, first at t=20 s, x=80 m. Stopped vehicles (>=5 s, <5 km/h): 0. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\20240417_141527-Omission\traffic_state_pos.png
+WARNINGS: 46 track breaks (ID switches or jumps) for 112 tracks; flow counts may be inflated.
+
+    frame 500/1026
+    frame 1000/1026
+[15/35] normal/05_31_22-right-200ft_TA_Free_IRX-I75_SR56.MP4 (102s)
+05_31_22-right-200ft_TA_Free_IRX-I75_SR56.MP4: scale 4.8 cm/px (median car = 95 px taken as 4.5 m); camera fit good on 100% of frames.
+Direction +: 25 vehicles over 41 s, 200 m of road seen. Median speed 88 km/h (85th pct 101); lowest space-mean speed in view 55 km/h; max density 67 veh/km; max flow 6102 veh/h. Congested cells (<40 km/h): 0/24. Stopped vehicles (>=5 s, <5 km/h): 0. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\05_31_22-right-200ft_TA_Free_IRX-I75_SR56\traffic_state_pos.png
+No warnings.
+
+    frame 500/3447
+    frame 1000/3447
+    frame 1500/3447
+    frame 2000/3447
+    frame 2500/3447
+    frame 3000/3447
+[16/35] incident/20240417_142905-Omission.mp4 (355s)
+20240417_142905-Omission.mp4: scale 5.0 cm/px (median car = 91 px taken as 4.5 m); camera fit good on 99% of frames.
+Direction +: 80 vehicles over 114 s, 420 m of road seen. Median speed 92 km/h (85th pct 103); lowest space-mean speed in view 58 km/h; max density 73 veh/km; max flow 6357 veh/h. Congested cells (<40 km/h): 0/63. Stopped vehicles (>=5 s, <5 km/h): 0. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\20240417_142905-Omission\traffic_state_pos.png
+No warnings.
+
+    frame 500/3222
+    frame 1000/3222
+    frame 1500/3222
+    frame 2000/3222
+    frame 2500/3222
+    frame 3000/3222
+[17/35] incident/20240417_141728-Omission.mp4 (309s)
+20240417_141728-Omission.mp4: scale 5.0 cm/px (median car = 89 px taken as 4.5 m); camera fit good on 99% of frames.
+Direction +: 46 vehicles over 106 s, 270 m of road seen. Median speed 93 km/h (85th pct 103); lowest space-mean speed in view 56 km/h; max density 94 veh/km; max flow 8444 veh/h. Congested cells (<40 km/h): 0/35. Stopped vehicles (>=5 s, <5 km/h): 0. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\20240417_141728-Omission\traffic_state_pos.png
+No warnings.
+
+    frame 500/2501
+    frame 1000/2501
+    frame 1500/2501
+    frame 2000/2501
+    frame 2500/2501
+[18/35] incident/right-8_24_22_I_75_incidentUpstream4.MP4 (260s)
+right-8_24_22_I_75_incidentUpstream4.MP4: scale 7.4 cm/px (median car = 61 px taken as 4.5 m); camera fit good on 100% of frames.
+Direction +: 175 vehicles over 100 s, 440 m of road seen. Median speed 1 km/h (85th pct 12); lowest space-mean speed in view 2 km/h; max density 441 veh/km; max flow 2805 veh/h. Congested cells (<40 km/h): 84/84, first at t=0 s, x=390 m. Stopped vehicles (>=5 s, <5 km/h): 101; id 1 at x=412.4 m from 1.0-6.9 s; id 6 at x=402.1 m from 1.0-9.2 s; id 7 at x=411.7 m from 1.0-6.4 s; id 15 at x=403.5 m from 1.0-8.8 s; id 17 at x=406.2 m from 1.1-7.8 s. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\right-8_24_22_I_75_incidentUpstream4\traffic_state_pos.png
+No warnings.
+
+    frame 500/4038
+    frame 1000/4038
+    frame 1500/4038
+    frame 2000/4038
+    frame 2500/4038
+    frame 3000/4038
+    frame 3500/4038
+    frame 4000/4038
+[19/35] incident/20240417_141607-Omission.mp4 (456s)
+20240417_141607-Omission.mp4: scale 5.1 cm/px (median car = 88 px taken as 4.5 m); camera fit good on 100% of frames.
+Direction +: 113 vehicles over 133 s, 530 m of road seen. Median speed 93 km/h (85th pct 101); lowest space-mean speed in view 50 km/h; max density 90 veh/km; max flow 8193 veh/h. Congested cells (<40 km/h): 0/78. Stopped vehicles (>=5 s, <5 km/h): 0. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\20240417_141607-Omission\traffic_state_pos.png
+No warnings.
+
+    frame 500/3744
+    frame 1000/3744
+    frame 1500/3744
+    frame 2000/3744
+    frame 2500/3744
+    frame 3000/3744
+    frame 3500/3744
+[20/35] incident/20240417_141648-Omission.mp4 (404s)
+20240417_141648-Omission.mp4: scale 5.1 cm/px (median car = 88 px taken as 4.5 m); camera fit good on 99% of frames.
+Direction +: 86 vehicles over 124 s, 400 m of road seen. Median speed 93 km/h (85th pct 101); lowest space-mean speed in view 67 km/h; max density 91 veh/km; max flow 8385 veh/h. Congested cells (<40 km/h): 0/56. Stopped vehicles (>=5 s, <5 km/h): 0. Figure: C:\Users\okmar\Desktop\fall26\AI in Mobility\project\titan\results\traffic_state\20240417_141648-Omission\traffic_state_pos.png
+No warnings.
+

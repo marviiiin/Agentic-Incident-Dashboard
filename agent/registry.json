@@ -1,0 +1,177 @@
+{
+ "v01": {
+  "file": "right-8_24_22_I_75_incidentUpstream4.MP4",
+  "stem": "right-8_24_22_I_75_incidentUpstream4",
+  "label": "incident"
+ },
+ "v02": {
+  "file": "10_27_22-right-200ft_South_IRX(2).MP4",
+  "stem": "10_27_22-right-200ft_South_IRX(2)",
+  "label": "incident"
+ },
+ "v03": {
+  "file": "10_27_22-right-200ft_South_IRX(4).MP4",
+  "stem": "10_27_22-right-200ft_South_IRX(4)",
+  "label": "incident"
+ },
+ "v04": {
+  "file": "20240417_142943-Omission.mp4",
+  "stem": "20240417_142943-Omission",
+  "label": "incident"
+ },
+ "v05": {
+  "file": "10_27_22-left-200ft_North_IRX(6).MP4",
+  "stem": "10_27_22-left-200ft_North_IRX(6)",
+  "label": "incident"
+ },
+ "v06": {
+  "file": "20240417_141607-Omission.mp4",
+  "stem": "20240417_141607-Omission",
+  "label": "incident"
+ },
+ "v07": {
+  "file": "10_27_22-left-200ft_North_IRX.MP4",
+  "stem": "10_27_22-left-200ft_North_IRX",
+  "label": "incident"
+ },
+ "v08": {
+  "file": "20240417_142620-Omission.mp4",
+  "stem": "20240417_142620-Omission",
+  "label": "incident"
+ },
+ "v09": {
+  "file": "10_27_22-left-200ft_North_IRX(3).MP4",
+  "stem": "10_27_22-left-200ft_North_IRX(3)",
+  "label": "incident"
+ },
+ "v10": {
+  "file": "10_27_22-right-200ft_South_IRX(3).MP4",
+  "stem": "10_27_22-right-200ft_South_IRX(3)",
+  "label": "incident"
+ },
+ "v11": {
+  "file": "20240417_142701-Omission.mp4",
+  "stem": "20240417_142701-Omission",
+  "label": "incident"
+ },
+ "v12": {
+  "file": "05_31_22-right-200ft_TA_Free_IRX-I75_SR56.MP4",
+  "stem": "05_31_22-right-200ft_TA_Free_IRX-I75_SR56",
+  "label": "normal"
+ },
+ "v13": {
+  "file": "05_31_22-right-200ft_TA_Congested_IRX2-I275-Hillsborough.MP4",
+  "stem": "05_31_22-right-200ft_TA_Congested_IRX2-I275-Hillsborough",
+  "label": "congestion"
+ },
+ "v14": {
+  "file": "20240417_142822-Omission.mp4",
+  "stem": "20240417_142822-Omission",
+  "label": "incident"
+ },
+ "v15": {
+  "file": "10_27_22-left-200ft_North_IRX(1).MP4",
+  "stem": "10_27_22-left-200ft_North_IRX(1)",
+  "label": "incident"
+ },
+ "v16": {
+  "file": "09_10_21-left-200_90_IRX.MP4",
+  "stem": "09_10_21-left-200_90_IRX",
+  "label": "incident"
+ },
+ "v17": {
+  "file": "05_31_22-right-200ft_TA_Free_IRX-I275-Hillsborough.MP4",
+  "stem": "05_31_22-right-200ft_TA_Free_IRX-I275-Hillsborough",
+  "label": "congestion"
+ },
+ "v18": {
+  "file": "05_31_22-left-200ft_AA_Congested_IRX-I275-Hillsborough.MP4",
+  "stem": "05_31_22-left-200ft_AA_Congested_IRX-I275-Hillsborough",
+  "label": "congestion"
+ },
+ "v19": {
+  "file": "left-4_20_22_Road_Ranger_Incident_2_3.MP4",
+  "stem": "left-4_20_22_Road_Ranger_Incident_2_3",
+  "label": "incident"
+ },
+ "v20": {
+  "file": "10_27_22-right-200ft_South_IRX(6).MP4",
+  "stem": "10_27_22-right-200ft_South_IRX(6)",
+  "label": "incident"
+ },
+ "v21": {
+  "file": "20240417_142741-Omission.mp4",
+  "stem": "20240417_142741-Omission",
+  "label": "incident"
+ },
+ "v22": {
+  "file": "20240417_141527-Omission.mp4",
+  "stem": "20240417_141527-Omission",
+  "label": "incident"
+ },
+ "v23": {
+  "file": "20240417_142905-Omission.mp4",
+  "stem": "20240417_142905-Omission",
+  "label": "incident"
+ },
+ "v24": {
+  "file": "20240417_141728-Omission.mp4",
+  "stem": "20240417_141728-Omission",
+  "label": "incident"
+ },
+ "v25": {
+  "file": "10_27_22-right-200ft_South_IRX(5).MP4",
+  "stem": "10_27_22-right-200ft_South_IRX(5)",
+  "label": "incident"
+ },
+ "v26": {
+  "file": "20240417_141648-Omission.mp4",
+  "stem": "20240417_141648-Omission",
+  "label": "incident"
+ },
+ "v27": {
+  "file": "20240417_143024-Omission.mp4",
+  "stem": "20240417_143024-Omission",
+  "label": "incident"
+ },
+ "v28": {
+  "file": "20240417_141810-Omission.mp4",
+  "stem": "20240417_141810-Omission",
+  "label": "incident"
+ },
+ "v29": {
+  "file": "left-5_31_22_Road_Ranger_3.MP4",
+  "stem": "left-5_31_22_Road_Ranger_3",
+  "label": "incident"
+ },
+ "v30": {
+  "file": "05_31_22-right-200ft_TA_Free_IRX2-I75_SR56.MP4",
+  "stem": "05_31_22-right-200ft_TA_Free_IRX2-I75_SR56",
+  "label": "normal"
+ },
+ "v31": {
+  "file": "8_24_22_I_75_incidentDownstream1.MP4",
+  "stem": "8_24_22_I_75_incidentDownstream1",
+  "label": "incident"
+ },
+ "v32": {
+  "file": "10_27_22-left-200ft_North_IRX(4).MP4",
+  "stem": "10_27_22-left-200ft_North_IRX(4)",
+  "label": "incident"
+ },
+ "v33": {
+  "file": "05_31_22-left-200ft_AA_Free_IRX3-I275-Hillsborough.MP4",
+  "stem": "05_31_22-left-200ft_AA_Free_IRX3-I275-Hillsborough",
+  "label": "normal"
+ },
+ "v34": {
+  "file": "20240417_142540-Omission.mp4",
+  "stem": "20240417_142540-Omission",
+  "label": "incident"
+ },
+ "v35": {
+  "file": "10_27_22-left-200ft_North_IRX(5).MP4",
+  "stem": "10_27_22-left-200ft_North_IRX(5)",
+  "label": "incident"
+ }
+}

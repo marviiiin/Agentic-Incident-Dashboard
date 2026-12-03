@@ -1,0 +1,61 @@
+{
+  "decision": {
+    "label": "normal",
+    "confidence": 0.9,
+    "incident_start_s": null,
+    "incident_location": null,
+    "reasons": [
+      "traffic slow only 0% of the time; no obstruction seen"
+    ]
+  },
+  "evidence": [
+    {
+      "direction": "+",
+      "vehicles": 25,
+      "usable": true,
+      "v_free_kmh": 102.5,
+      "v_free_source": "85th pct of free vehicles",
+      "obstructions": [],
+      "seen_time_bins": 11,
+      "slow_fraction": 0.0,
+      "active_bottleneck": null,
+      "impact": {
+        "total_time_veh_s": 33.0,
+        "total_distance_veh_km": 0.784,
+        "space_mean_speed_kmh": 85.6,
+        "total_delay_veh_s": 5.4,
+        "delay_per_vehicle_s": 0.2,
+        "extra_travel_time_s_per_km": 6.9
+      },
+      "speed_by_time_kmh": [
+        76.2,
+        null,
+        null,
+        null,
+        null,
+        null,
+        108.6,
+        91.4,
+        91.7,
+        null,
+        null,
+        null,
+        93.3,
+        95.7,
+        94.3,
+        82.0,
+        null,
+        null,
+        77.0,
+        72.4,
+        73.7
+      ]
+    },
+    {
+      "direction": "-",
+      "vehicles": 0,
+      "usable": false
+    }
+  ],
+  "meta_warnings": []
+}

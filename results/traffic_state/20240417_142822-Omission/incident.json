@@ -1,0 +1,101 @@
+{
+  "decision": {
+    "label": "normal",
+    "confidence": 0.9,
+    "incident_start_s": null,
+    "incident_location": null,
+    "reasons": [
+      "traffic slow only 0% of the time; no obstruction seen"
+    ]
+  },
+  "evidence": [
+    {
+      "direction": "+",
+      "vehicles": 78,
+      "usable": true,
+      "v_free_kmh": 104.1,
+      "v_free_source": "85th pct of free vehicles",
+      "obstructions": [],
+      "seen_time_bins": 33,
+      "slow_fraction": 0.0,
+      "active_bottleneck": null,
+      "impact": {
+        "total_time_veh_s": 103.5,
+        "total_distance_veh_km": 2.511,
+        "space_mean_speed_kmh": 87.3,
+        "total_delay_veh_s": 16.7,
+        "delay_per_vehicle_s": 0.2,
+        "extra_travel_time_s_per_km": 6.6
+      },
+      "speed_by_time_kmh": [
+        null,
+        53.1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        54.1,
+        91.5,
+        null,
+        null,
+        72.1,
+        null,
+        90.9,
+        90.6,
+        101.9,
+        97.4,
+        99.4,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        95.7,
+        111.9,
+        null,
+        99.2,
+        87.1,
+        71.9,
+        89.3,
+        89.3,
+        null,
+        null,
+        84.8,
+        90.3,
+        98.8,
+        100.8,
+        78.4,
+        94.8,
+        99.0,
+        null,
+        null,
+        95.3,
+        87.5,
+        84.0,
+        84.7,
+        97.4,
+        95.9,
+        92.1,
+        77.9,
+        103.9,
+        105.6,
+        null,
+        null
+      ]
+    },
+    {
+      "direction": "-",
+      "vehicles": 0,
+      "usable": false
+    }
+  ],
+  "meta_warnings": [
+    "44 track breaks (ID switches or jumps) for 89 tracks; flow counts may be inflated."
+  ]
+}

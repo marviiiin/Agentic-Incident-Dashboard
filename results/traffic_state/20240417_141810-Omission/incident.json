@@ -1,0 +1,76 @@
+{
+  "decision": {
+    "label": "normal",
+    "confidence": 0.9,
+    "incident_start_s": null,
+    "incident_location": null,
+    "reasons": [
+      "traffic slow only 0% of the time; no obstruction seen"
+    ]
+  },
+  "evidence": [
+    {
+      "direction": "+",
+      "vehicles": 10,
+      "usable": true,
+      "v_free_kmh": 98.8,
+      "v_free_source": "85th pct of free vehicles",
+      "obstructions": [],
+      "seen_time_bins": 4,
+      "slow_fraction": 0.0,
+      "active_bottleneck": null,
+      "impact": {
+        "total_time_veh_s": 13.3,
+        "total_distance_veh_km": 0.316,
+        "space_mean_speed_kmh": 85.6,
+        "total_delay_veh_s": 1.8,
+        "delay_per_vehicle_s": 0.2,
+        "extra_travel_time_s_per_km": 5.6
+      },
+      "speed_by_time_kmh": [
+        92.6,
+        81.0,
+        null,
+        null,
+        null,
+        null,
+        101.2,
+        91.5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "direction": "-",
+      "vehicles": 0,
+      "usable": false
+    }
+  ],
+  "meta_warnings": [
+    "6 track breaks (ID switches or jumps) for 13 tracks; flow counts may be inflated."
+  ]
+}

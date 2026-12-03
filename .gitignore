@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+*.key
+data/master/
+results/agent*/

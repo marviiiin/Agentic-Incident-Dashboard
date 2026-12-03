@@ -1,0 +1,89 @@
+{
+  "decision": {
+    "label": "incident",
+    "confidence": 0.9,
+    "incident_start_s": 30.2,
+    "incident_location": [
+      "+",
+      166.9
+    ],
+    "reasons": [
+      "dir +: vehicle 210 stopped 7.0 s at x=166.9 m while 4 vehicles passed it (obstruction)"
+    ]
+  },
+  "evidence": [
+    {
+      "direction": "+",
+      "vehicles": 109,
+      "usable": true,
+      "v_free_kmh": 100.0,
+      "v_free_source": "default 100 km/h",
+      "obstructions": [
+        {
+          "id": 210,
+          "t_start_s": 30.2,
+          "t_end_s": 37.2,
+          "visible_s": 7.0,
+          "x_m": 166.9,
+          "lateral_m": 19.2,
+          "vehicles_passing": 4,
+          "closest_passing_lateral_gap_m": 5.7
+        }
+      ],
+      "seen_time_bins": 34,
+      "slow_fraction": 0.85,
+      "active_bottleneck": null,
+      "impact": {
+        "total_time_veh_s": 281.3,
+        "total_distance_veh_km": 1.72,
+        "space_mean_speed_kmh": 22.0,
+        "total_delay_veh_s": 219.4,
+        "delay_per_vehicle_s": 2.0,
+        "extra_travel_time_s_per_km": 127.6
+      },
+      "speed_by_time_kmh": [
+        19.2,
+        11.2,
+        21.4,
+        23.9,
+        21.4,
+        23.2,
+        22.8,
+        21.4,
+        18.1,
+        20.1,
+        23.0,
+        19.5,
+        13.5,
+        21.9,
+        12.6,
+        15.1,
+        11.5,
+        14.1,
+        21.9,
+        21.2,
+        46.9,
+        46.5,
+        48.5,
+        48.0,
+        40.9,
+        24.7,
+        24.8,
+        30.2,
+        24.3,
+        18.8,
+        11.5,
+        16.8,
+        19.4,
+        30.4,
+        null
+      ]
+    },
+    {
+      "direction": "-",
+      "vehicles": 0,
+      "usable": false
+    }
+  ],
+  "meta_warnings": []
+}

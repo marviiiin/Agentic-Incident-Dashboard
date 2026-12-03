@@ -1,0 +1,43 @@
+{
+  "video": "C:\\Users\\okmar\\Desktop\\fall26\\AI in Mobility\\project\\titan\\data\\master\\videos\\darts_35\\congestion\\05_31_22-right-200ft_TA_Free_IRX-I275-Hillsborough.MP4",
+  "meta": {
+    "fps": 25.0,
+    "m_per_px": 0.04874141853738062,
+    "scale_source": "median car = 92 px taken as 4.5 m",
+    "axis_deg": 0.5018664559303927,
+    "n_frames": 1526,
+    "duration_s": 61.04,
+    "n_tracks": 66,
+    "n_segments": 67,
+    "camera_fit_ok_frac": 1.0,
+    "warnings": []
+  },
+  "directions": [
+    {
+      "direction": "+",
+      "vehicles": 65,
+      "road_seen_m": 290.0,
+      "median_speed_kmh": 47.2586101041889,
+      "p85_speed_kmh": 73.56169503943325,
+      "min_space_mean_speed_kmh": 20.45495516984018,
+      "max_density_veh_km": 191.38816672945643,
+      "max_flow_veh_h": 7772.459943756834,
+      "observed_cells": 33,
+      "congested_cells": 9,
+      "first_congested_cell": {
+        "t_s": 0.0,
+        "x_m": 10.0
+      },
+      "stopped_vehicles": [
+        {
+          "id": 81,
+          "from_s": 20.4,
+          "to_s": 27.2,
+          "x_m": 116.6,
+          "lateral_m": 16.6
+        }
+      ],
+      "figure": "C:\\Users\\okmar\\Desktop\\fall26\\AI in Mobility\\project\\titan\\results\\traffic_state\\05_31_22-right-200ft_TA_Free_IRX-I275-Hillsborough\\traffic_state_pos.png"
+    }
+  ]
+}

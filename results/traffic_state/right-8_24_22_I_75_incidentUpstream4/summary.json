@@ -1,0 +1,743 @@
+{
+  "video": "C:\\Users\\okmar\\Desktop\\fall26\\AI in Mobility\\project\\titan\\data\\master\\videos\\darts_35\\incident\\right-8_24_22_I_75_incidentUpstream4.MP4",
+  "meta": {
+    "fps": 25.0,
+    "m_per_px": 0.07354650010837006,
+    "scale_source": "median car = 61 px taken as 4.5 m",
+    "axis_deg": 3.6463431931840686,
+    "n_frames": 2501,
+    "duration_s": 100.04,
+    "n_tracks": 175,
+    "n_segments": 191,
+    "camera_fit_ok_frac": 0.998000799680128,
+    "warnings": []
+  },
+  "directions": [
+    {
+      "direction": "+",
+      "vehicles": 175,
+      "road_seen_m": 440.0,
+      "median_speed_kmh": 1.4427982984750316,
+      "p85_speed_kmh": 11.5723989949363,
+      "min_space_mean_speed_kmh": 2.1629633140717153,
+      "max_density_veh_km": 440.83331230105784,
+      "max_flow_veh_h": 2804.761689120638,
+      "observed_cells": 84,
+      "congested_cells": 84,
+      "first_congested_cell": {
+        "t_s": 0.0,
+        "x_m": 390.0
+      },
+      "stopped_vehicles": [
+        {
+          "id": 1,
+          "from_s": 1.0,
+          "to_s": 6.9,
+          "x_m": 412.4,
+          "lateral_m": 28.2
+        },
+        {
+          "id": 6,
+          "from_s": 1.0,
+          "to_s": 9.2,
+          "x_m": 402.1,
+          "lateral_m": 18.3
+        },
+        {
+          "id": 7,
+          "from_s": 1.0,
+          "to_s": 6.4,
+          "x_m": 411.7,
+          "lateral_m": 17.6
+        },
+        {
+          "id": 15,
+          "from_s": 1.0,
+          "to_s": 8.8,
+          "x_m": 403.5,
+          "lateral_m": 28.9
+        },
+        {
+          "id": 17,
+          "from_s": 1.1,
+          "to_s": 7.8,
+          "x_m": 406.2,
+          "lateral_m": 15.2
+        },
+        {
+          "id": 20,
+          "from_s": 1.1,
+          "to_s": 9.4,
+          "x_m": 400.9,
+          "lateral_m": 15.5
+        },
+        {
+          "id": 23,
+          "from_s": 1.5,
+          "to_s": 10.9,
+          "x_m": 394.2,
+          "lateral_m": 18.9
+        },
+        {
+          "id": 24,
+          "from_s": 1.5,
+          "to_s": 10.7,
+          "x_m": 396.0,
+          "lateral_m": 29.7
+        },
+        {
+          "id": 26,
+          "from_s": 2.2,
+          "to_s": 10.7,
+          "x_m": 395.5,
+          "lateral_m": 15.9
+        },
+        {
+          "id": 28,
+          "from_s": 3.0,
+          "to_s": 12.2,
+          "x_m": 389.5,
+          "lateral_m": 30.2
+        },
+        {
+          "id": 32,
+          "from_s": 4.2,
+          "to_s": 13.2,
+          "x_m": 385.4,
+          "lateral_m": 19.6
+        },
+        {
+          "id": 33,
+          "from_s": 4.5,
+          "to_s": 12.5,
+          "x_m": 385.8,
+          "lateral_m": 16.2
+        },
+        {
+          "id": 34,
+          "from_s": 5.0,
+          "to_s": 14.2,
+          "x_m": 380.7,
+          "lateral_m": 31.3
+        },
+        {
+          "id": 37,
+          "from_s": 6.3,
+          "to_s": 14.4,
+          "x_m": 378.8,
+          "lateral_m": 20.2
+        },
+        {
+          "id": 39,
+          "from_s": 9.5,
+          "to_s": 15.7,
+          "x_m": 374.6,
+          "lateral_m": 31.8
+        },
+        {
+          "id": 47,
+          "from_s": 8.2,
+          "to_s": 17.2,
+          "x_m": 367.5,
+          "lateral_m": 32.5
+        },
+        {
+          "id": 56,
+          "from_s": 10.1,
+          "to_s": 19.2,
+          "x_m": 358.6,
+          "lateral_m": 33.4
+        },
+        {
+          "id": 67,
+          "from_s": 11.6,
+          "to_s": 20.7,
+          "x_m": 352.2,
+          "lateral_m": 33.6
+        },
+        {
+          "id": 76,
+          "from_s": 13.5,
+          "to_s": 23.8,
+          "x_m": 341.5,
+          "lateral_m": 34.8
+        },
+        {
+          "id": 80,
+          "from_s": 19.2,
+          "to_s": 26.0,
+          "x_m": 331.4,
+          "lateral_m": 19.0
+        },
+        {
+          "id": 83,
+          "from_s": 16.7,
+          "to_s": 25.7,
+          "x_m": 330.8,
+          "lateral_m": 35.0
+        },
+        {
+          "id": 95,
+          "from_s": 18.1,
+          "to_s": 27.3,
+          "x_m": 324.1,
+          "lateral_m": 35.5
+        },
+        {
+          "id": 98,
+          "from_s": 19.9,
+          "to_s": 29.2,
+          "x_m": 316.2,
+          "lateral_m": 35.6
+        },
+        {
+          "id": 102,
+          "from_s": 20.5,
+          "to_s": 28.1,
+          "x_m": 316.2,
+          "lateral_m": 19.6
+        },
+        {
+          "id": 114,
+          "from_s": 24.0,
+          "to_s": 31.7,
+          "x_m": 301.1,
+          "lateral_m": 19.9
+        },
+        {
+          "id": 121,
+          "from_s": 27.5,
+          "to_s": 39.2,
+          "x_m": 281.4,
+          "lateral_m": 41.0
+        },
+        {
+          "id": 122,
+          "from_s": 28.6,
+          "to_s": 38.1,
+          "x_m": 279.3,
+          "lateral_m": 20.4
+        },
+        {
+          "id": 123,
+          "from_s": 29.4,
+          "to_s": 40.8,
+          "x_m": 272.8,
+          "lateral_m": 37.9
+        },
+        {
+          "id": 131,
+          "from_s": 32.0,
+          "to_s": 41.2,
+          "x_m": 266.2,
+          "lateral_m": 41.3
+        },
+        {
+          "id": 136,
+          "from_s": 36.2,
+          "to_s": 45.5,
+          "x_m": 253.2,
+          "lateral_m": 38.1
+        },
+        {
+          "id": 145,
+          "from_s": 34.9,
+          "to_s": 44.6,
+          "x_m": 253.7,
+          "lateral_m": 41.9
+        },
+        {
+          "id": 153,
+          "from_s": 36.9,
+          "to_s": 46.4,
+          "x_m": 245.9,
+          "lateral_m": 42.2
+        },
+        {
+          "id": 155,
+          "from_s": 38.1,
+          "to_s": 47.2,
+          "x_m": 240.5,
+          "lateral_m": 38.7
+        },
+        {
+          "id": 158,
+          "from_s": 38.3,
+          "to_s": 47.8,
+          "x_m": 240.1,
+          "lateral_m": 42.1
+        },
+        {
+          "id": 168,
+          "from_s": 39.7,
+          "to_s": 48.6,
+          "x_m": 234.0,
+          "lateral_m": 39.2
+        },
+        {
+          "id": 170,
+          "from_s": 39.6,
+          "to_s": 49.2,
+          "x_m": 234.3,
+          "lateral_m": 42.3
+        },
+        {
+          "id": 181,
+          "from_s": 41.3,
+          "to_s": 50.2,
+          "x_m": 227.2,
+          "lateral_m": 39.4
+        },
+        {
+          "id": 193,
+          "from_s": 42.0,
+          "to_s": 48.6,
+          "x_m": 218.6,
+          "lateral_m": 43.2
+        },
+        {
+          "id": 194,
+          "from_s": 43.0,
+          "to_s": 52.8,
+          "x_m": 218.7,
+          "lateral_m": 39.5
+        },
+        {
+          "id": 205,
+          "from_s": 45.3,
+          "to_s": 54.8,
+          "x_m": 210.8,
+          "lateral_m": 39.6
+        },
+        {
+          "id": 216,
+          "from_s": 49.0,
+          "to_s": 54.9,
+          "x_m": 209.9,
+          "lateral_m": 22.6
+        },
+        {
+          "id": 217,
+          "from_s": 47.5,
+          "to_s": 56.7,
+          "x_m": 203.0,
+          "lateral_m": 39.9
+        },
+        {
+          "id": 219,
+          "from_s": 47.9,
+          "to_s": 57.8,
+          "x_m": 199.1,
+          "lateral_m": 42.9
+        },
+        {
+          "id": 228,
+          "from_s": 49.4,
+          "to_s": 58.4,
+          "x_m": 195.8,
+          "lateral_m": 39.7
+        },
+        {
+          "id": 231,
+          "from_s": 50.0,
+          "to_s": 59.6,
+          "x_m": 191.5,
+          "lateral_m": 43.9
+        },
+        {
+          "id": 245,
+          "from_s": 52.0,
+          "to_s": 61.7,
+          "x_m": 182.6,
+          "lateral_m": 44.3
+        },
+        {
+          "id": 247,
+          "from_s": 52.0,
+          "to_s": 61.2,
+          "x_m": 184.6,
+          "lateral_m": 40.1
+        },
+        {
+          "id": 261,
+          "from_s": 54.1,
+          "to_s": 63.6,
+          "x_m": 174.3,
+          "lateral_m": 44.4
+        },
+        {
+          "id": 267,
+          "from_s": 54.1,
+          "to_s": 63.1,
+          "x_m": 176.0,
+          "lateral_m": 41.0
+        },
+        {
+          "id": 271,
+          "from_s": 54.3,
+          "to_s": 64.0,
+          "x_m": 172.4,
+          "lateral_m": 24.0
+        },
+        {
+          "id": 286,
+          "from_s": 55.7,
+          "to_s": 64.7,
+          "x_m": 169.1,
+          "lateral_m": 40.5
+        },
+        {
+          "id": 287,
+          "from_s": 57.1,
+          "to_s": 66.9,
+          "x_m": 161.2,
+          "lateral_m": 44.3
+        },
+        {
+          "id": 293,
+          "from_s": 57.8,
+          "to_s": 66.7,
+          "x_m": 158.4,
+          "lateral_m": 40.8
+        },
+        {
+          "id": 296,
+          "from_s": 59.0,
+          "to_s": 68.1,
+          "x_m": 154.1,
+          "lateral_m": 24.4
+        },
+        {
+          "id": 299,
+          "from_s": 59.6,
+          "to_s": 69.1,
+          "x_m": 149.6,
+          "lateral_m": 40.7
+        },
+        {
+          "id": 301,
+          "from_s": 59.7,
+          "to_s": 69.6,
+          "x_m": 150.0,
+          "lateral_m": 44.4
+        },
+        {
+          "id": 311,
+          "from_s": 61.8,
+          "to_s": 73.9,
+          "x_m": 135.4,
+          "lateral_m": 40.6
+        },
+        {
+          "id": 314,
+          "from_s": 61.9,
+          "to_s": 71.5,
+          "x_m": 141.3,
+          "lateral_m": 44.1
+        },
+        {
+          "id": 322,
+          "from_s": 62.2,
+          "to_s": 70.5,
+          "x_m": 143.3,
+          "lateral_m": 24.9
+        },
+        {
+          "id": 328,
+          "from_s": 64.4,
+          "to_s": 74.2,
+          "x_m": 130.7,
+          "lateral_m": 44.1
+        },
+        {
+          "id": 331,
+          "from_s": 64.6,
+          "to_s": 73.0,
+          "x_m": 133.2,
+          "lateral_m": 24.5
+        },
+        {
+          "id": 340,
+          "from_s": 66.3,
+          "to_s": 76.0,
+          "x_m": 123.2,
+          "lateral_m": 44.5
+        },
+        {
+          "id": 344,
+          "from_s": 66.8,
+          "to_s": 75.6,
+          "x_m": 121.0,
+          "lateral_m": 40.5
+        },
+        {
+          "id": 346,
+          "from_s": 67.2,
+          "to_s": 75.5,
+          "x_m": 121.9,
+          "lateral_m": 25.0
+        },
+        {
+          "id": 347,
+          "from_s": 67.8,
+          "to_s": 77.5,
+          "x_m": 116.8,
+          "lateral_m": 44.3
+        },
+        {
+          "id": 352,
+          "from_s": 68.5,
+          "to_s": 77.5,
+          "x_m": 113.7,
+          "lateral_m": 40.7
+        },
+        {
+          "id": 354,
+          "from_s": 69.6,
+          "to_s": 79.4,
+          "x_m": 109.8,
+          "lateral_m": 44.1
+        },
+        {
+          "id": 355,
+          "from_s": 69.3,
+          "to_s": 77.8,
+          "x_m": 112.9,
+          "lateral_m": 24.9
+        },
+        {
+          "id": 361,
+          "from_s": 70.3,
+          "to_s": 79.8,
+          "x_m": 106.5,
+          "lateral_m": 40.7
+        },
+        {
+          "id": 367,
+          "from_s": 71.0,
+          "to_s": 80.9,
+          "x_m": 104.1,
+          "lateral_m": 44.4
+        },
+        {
+          "id": 372,
+          "from_s": 71.6,
+          "to_s": 80.9,
+          "x_m": 103.5,
+          "lateral_m": 24.9
+        },
+        {
+          "id": 374,
+          "from_s": 72.5,
+          "to_s": 82.6,
+          "x_m": 97.6,
+          "lateral_m": 41.0
+        },
+        {
+          "id": 375,
+          "from_s": 72.8,
+          "to_s": 82.8,
+          "x_m": 97.1,
+          "lateral_m": 44.2
+        },
+        {
+          "id": 380,
+          "from_s": 73.8,
+          "to_s": 83.6,
+          "x_m": 94.0,
+          "lateral_m": 25.2
+        },
+        {
+          "id": 381,
+          "from_s": 74.2,
+          "to_s": 84.2,
+          "x_m": 92.4,
+          "lateral_m": 44.7
+        },
+        {
+          "id": 382,
+          "from_s": 74.8,
+          "to_s": 84.9,
+          "x_m": 88.4,
+          "lateral_m": 41.0
+        },
+        {
+          "id": 386,
+          "from_s": 75.6,
+          "to_s": 85.6,
+          "x_m": 85.8,
+          "lateral_m": 44.3
+        },
+        {
+          "id": 396,
+          "from_s": 75.4,
+          "to_s": 83.5,
+          "x_m": 83.8,
+          "lateral_m": 40.8
+        },
+        {
+          "id": 397,
+          "from_s": 76.7,
+          "to_s": 86.5,
+          "x_m": 82.5,
+          "lateral_m": 26.1
+        },
+        {
+          "id": 401,
+          "from_s": 77.4,
+          "to_s": 87.4,
+          "x_m": 79.1,
+          "lateral_m": 45.1
+        },
+        {
+          "id": 412,
+          "from_s": 78.8,
+          "to_s": 88.8,
+          "x_m": 73.4,
+          "lateral_m": 44.7
+        },
+        {
+          "id": 413,
+          "from_s": 78.5,
+          "to_s": 88.4,
+          "x_m": 75.2,
+          "lateral_m": 26.1
+        },
+        {
+          "id": 414,
+          "from_s": 78.8,
+          "to_s": 88.9,
+          "x_m": 72.8,
+          "lateral_m": 41.4
+        },
+        {
+          "id": 424,
+          "from_s": 80.1,
+          "to_s": 90.1,
+          "x_m": 68.5,
+          "lateral_m": 45.1
+        },
+        {
+          "id": 428,
+          "from_s": 80.7,
+          "to_s": 93.3,
+          "x_m": 60.9,
+          "lateral_m": 41.7
+        },
+        {
+          "id": 434,
+          "from_s": 82.4,
+          "to_s": 93.7,
+          "x_m": 56.5,
+          "lateral_m": 26.6
+        },
+        {
+          "id": 448,
+          "from_s": 85.4,
+          "to_s": 95.6,
+          "x_m": 47.3,
+          "lateral_m": 41.7
+        },
+        {
+          "id": 449,
+          "from_s": 85.4,
+          "to_s": 95.5,
+          "x_m": 48.7,
+          "lateral_m": 44.7
+        },
+        {
+          "id": 453,
+          "from_s": 86.9,
+          "to_s": 98.2,
+          "x_m": 41.7,
+          "lateral_m": 41.7
+        },
+        {
+          "id": 464,
+          "from_s": 88.0,
+          "to_s": 96.9,
+          "x_m": 39.9,
+          "lateral_m": 27.1
+        },
+        {
+          "id": 467,
+          "from_s": 88.4,
+          "to_s": 100.0,
+          "x_m": 35.8,
+          "lateral_m": 41.7
+        },
+        {
+          "id": 472,
+          "from_s": 89.4,
+          "to_s": 100.0,
+          "x_m": 39.9,
+          "lateral_m": 44.7
+        },
+        {
+          "id": 473,
+          "from_s": 89.9,
+          "to_s": 100.0,
+          "x_m": 29.9,
+          "lateral_m": 41.1
+        },
+        {
+          "id": 474,
+          "from_s": 94.9,
+          "to_s": 100.0,
+          "x_m": 35.1,
+          "lateral_m": 26.9
+        },
+        {
+          "id": 476,
+          "from_s": 90.6,
+          "to_s": 100.0,
+          "x_m": 33.5,
+          "lateral_m": 44.4
+        },
+        {
+          "id": 479,
+          "from_s": 91.6,
+          "to_s": 100.0,
+          "x_m": 23.1,
+          "lateral_m": 41.5
+        },
+        {
+          "id": 481,
+          "from_s": 92.4,
+          "to_s": 100.0,
+          "x_m": 24.2,
+          "lateral_m": 44.3
+        },
+        {
+          "id": 486,
+          "from_s": 93.0,
+          "to_s": 100.0,
+          "x_m": 17.5,
+          "lateral_m": 41.0
+        },
+        {
+          "id": 491,
+          "from_s": 93.1,
+          "to_s": 100.0,
+          "x_m": 19.1,
+          "lateral_m": 27.3
+        },
+        {
+          "id": 504,
+          "from_s": 93.7,
+          "to_s": 100.0,
+          "x_m": 19.1,
+          "lateral_m": 44.2
+        },
+        {
+          "id": 508,
+          "from_s": 94.8,
+          "to_s": 100.0,
+          "x_m": 11.2,
+          "lateral_m": 41.1
+        }
+      ],
+      "figure": "C:\\Users\\okmar\\Desktop\\fall26\\AI in Mobility\\project\\titan\\results\\traffic_state\\right-8_24_22_I_75_incidentUpstream4\\traffic_state_pos.png"
+    }
+  ]
+}

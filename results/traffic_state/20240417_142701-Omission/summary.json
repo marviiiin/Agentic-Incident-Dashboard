@@ -1,0 +1,51 @@
+{
+  "video": "C:\\Users\\okmar\\Desktop\\fall26\\AI in Mobility\\project\\titan\\data\\master\\videos\\darts_35\\incident\\20240417_142701-Omission.mp4",
+  "meta": {
+    "fps": 29.26593189849607,
+    "m_per_px": 0.05503702876484988,
+    "scale_source": "median car = 82 px taken as 4.5 m",
+    "axis_deg": -0.8692776654698334,
+    "n_frames": 3205,
+    "duration_s": 109.51299999999999,
+    "n_tracks": 95,
+    "n_segments": 80,
+    "camera_fit_ok_frac": 0.9909516380655227,
+    "warnings": [
+      "77 track breaks (ID switches or jumps) for 95 tracks; flow counts may be inflated."
+    ]
+  },
+  "directions": [
+    {
+      "direction": "+",
+      "vehicles": 72,
+      "road_seen_m": 430.0,
+      "median_speed_kmh": 83.24429496504013,
+      "p85_speed_kmh": 97.89556170820994,
+      "min_space_mean_speed_kmh": 0.00019869522051690571,
+      "max_density_veh_km": 73.34880381630164,
+      "max_flow_veh_h": 6186.502261701373,
+      "observed_cells": 64,
+      "congested_cells": 3,
+      "first_congested_cell": {
+        "t_s": 55.0,
+        "x_m": 200.0
+      },
+      "stopped_vehicles": [],
+      "figure": "C:\\Users\\okmar\\Desktop\\fall26\\AI in Mobility\\project\\titan\\results\\traffic_state\\20240417_142701-Omission\\traffic_state_pos.png"
+    },
+    {
+      "direction": "-",
+      "vehicles": 7,
+      "road_seen_m": 430.0,
+      "median_speed_kmh": 74.94563684816985,
+      "p85_speed_kmh": 93.01997767628926,
+      "min_space_mean_speed_kmh": 67.60804013317937,
+      "max_density_veh_km": 20.002799996843642,
+      "max_flow_veh_h": 1657.1949477934152,
+      "observed_cells": 17,
+      "congested_cells": 0,
+      "stopped_vehicles": [],
+      "figure": "C:\\Users\\okmar\\Desktop\\fall26\\AI in Mobility\\project\\titan\\results\\traffic_state\\20240417_142701-Omission\\traffic_state_neg.png"
+    }
+  ]
+}

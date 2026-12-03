@@ -1,0 +1,8 @@
+flask>=3.0
+anthropic
+numpy
+scipy
+matplotlib
+opencv-python
+ultralytics
+scikit-learn

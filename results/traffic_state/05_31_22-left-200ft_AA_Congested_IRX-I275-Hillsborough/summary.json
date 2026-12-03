@@ -1,0 +1,64 @@
+{
+  "video": "data\\master\\videos\\darts_35\\congestion\\05_31_22-left-200ft_AA_Congested_IRX-I275-Hillsborough.MP4",
+  "meta": {
+    "fps": 25.0,
+    "m_per_px": 0.0511843003710624,
+    "scale_source": "median car = 88 px taken as 4.5 m",
+    "axis_deg": 0.28905324632873025,
+    "n_frames": 1701,
+    "duration_s": 68.04,
+    "n_tracks": 107,
+    "n_segments": 109,
+    "camera_fit_ok_frac": 1.0,
+    "warnings": []
+  },
+  "directions": [
+    {
+      "direction": "+",
+      "vehicles": 107,
+      "road_seen_m": 340.0,
+      "median_speed_kmh": 18.78027711613463,
+      "p85_speed_kmh": 41.41009471318477,
+      "min_space_mean_speed_kmh": 12.447610155449544,
+      "max_density_veh_km": 253.07367472524888,
+      "max_flow_veh_h": 4939.793151008865,
+      "observed_cells": 40,
+      "congested_cells": 38,
+      "first_congested_cell": {
+        "t_s": 0.0,
+        "x_m": 290.0
+      },
+      "stopped_vehicles": [
+        {
+          "id": 131,
+          "from_s": 19.2,
+          "to_s": 24.5,
+          "x_m": 217.2,
+          "lateral_m": 17.9
+        },
+        {
+          "id": 210,
+          "from_s": 30.2,
+          "to_s": 37.2,
+          "x_m": 166.9,
+          "lateral_m": 19.2
+        },
+        {
+          "id": 260,
+          "from_s": 36.5,
+          "to_s": 41.5,
+          "x_m": 141.4,
+          "lateral_m": 16.1
+        },
+        {
+          "id": 290,
+          "from_s": 44.7,
+          "to_s": 50.4,
+          "x_m": 104.0,
+          "lateral_m": 15.2
+        }
+      ],
+      "figure": "C:\\Users\\okmar\\Desktop\\fall26\\AI in Mobility\\project\\titan\\results\\traffic_state\\05_31_22-left-200ft_AA_Congested_IRX-I275-Hillsborough\\traffic_state_pos.png"
+    }
+  ]
+}
